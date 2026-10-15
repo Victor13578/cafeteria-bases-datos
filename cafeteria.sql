@@ -1,5 +1,3 @@
--- schema.sql · Sistema híbrido relacional-vectorial para una cafetería
--- NOTA: script no ejecutado todavía; validarlo en el entorno elegido (PostgreSQL + pgvector).
 CREATE EXTENSION IF NOT EXISTS vector;
 
 -- ===== Tablas relacionales =====
@@ -47,15 +45,15 @@ CREATE TABLE ingrediente (
   descripcion         TEXT,
   unidad_medida       VARCHAR(20) NOT NULL,
   costo_unitario      NUMERIC(12,2) NOT NULL CHECK (costo_unitario >= 0),
-  stock_ingrediente NUMERIC(12,3) NOT NULL DEFAULT 0
-    CHECK (stock_ingrediente >= 0)       -- rechaza la venta si falta ingrediente
+  cantidad            NUMERIC(12,3) NOT NULL DEFAULT 0
+    CHECK (cantidad >= 0)       -- rechaza la venta si falta ingrediente
 );
 
 -- Relación N:M Producto-Ingrediente
 CREATE TABLE producto_ingrediente (
   id_producto    INT NOT NULL REFERENCES producto(id_producto) ON DELETE CASCADE,
   id_ingrediente INT NOT NULL REFERENCES ingrediente(id_ingrediente),
-  cantidad       NUMERIC(10,3) NOT NULL CHECK (cantidad > 0),  -- por unidad de producto
+  cantidad_requerida NUMERIC(10,3) NOT NULL CHECK (cantidad_requerida > 0),  -- por unidad de producto
   PRIMARY KEY (id_producto, id_ingrediente)
 );
 
@@ -72,7 +70,7 @@ CREATE TABLE proveedor_ingrediente (
   id_proveedor   INT NOT NULL REFERENCES proveedor(id_proveedor) ON DELETE CASCADE,
   id_ingrediente INT NOT NULL REFERENCES ingrediente(id_ingrediente) ON DELETE CASCADE,
   precio         NUMERIC(12,2) NOT NULL CHECK (precio >= 0),
-  tiempo_entrega INT CHECK (tiempo_entrega >= 0),  -- unidad (días u horas): pendiente de definir
+  tiempo_entrega INT CHECK (tiempo_entrega >= 0),  -- unidad (dias)
   PRIMARY KEY (id_proveedor, id_ingrediente)
 );
 
@@ -170,7 +168,7 @@ CREATE TABLE query_embeddings (
 CREATE INDEX ON embeddings_texto  USING hnsw (vector_embedding vector_cosine_ops);
 CREATE INDEX ON embeddings_imagen USING hnsw (vector_embedding vector_cosine_ops);
 
--- ===== Vistas para evitar triggers =====
+-- ===== Vistas  =====
 -- El total se calcula al consultar; no se almacena duplicado en compra.
 CREATE VIEW vista_total_compra AS
 SELECT
@@ -180,8 +178,7 @@ FROM compra c
 LEFT JOIN detalle_compra dc ON dc.id_compra = c.id_compra
 GROUP BY c.id_compra;
 
--- Disponibilidad: TRUE si el producto tiene receta y alcanza para preparar
--- al menos una unidad con las existencias actuales.
+-- Disponibilidad
 CREATE VIEW vista_disponibilidad AS
 SELECT
   p.id_producto,
@@ -197,7 +194,7 @@ SELECT
       FROM producto_ingrediente pi
       JOIN ingrediente i ON i.id_ingrediente = pi.id_ingrediente
       WHERE pi.id_producto = p.id_producto
-        AND i.stock_ingrediente < pi.cantidad
+        AND i.cantidad < pi.cantidad_requerida
     )
   ) AS disponibilidad
 FROM producto p;
@@ -213,7 +210,7 @@ FROM producto p;
 --
 -- Descontar los ingredientes usados en esa línea de venta:
 -- UPDATE ingrediente i
--- SET stock_ingrediente = i.stock_ingrediente - (3 * pi.cantidad)
+-- SET cantidad = i.cantidad - (3 * pi.cantidad_requerida)
 -- FROM producto_ingrediente pi
 -- WHERE pi.id_producto = 2
 --   AND pi.id_ingrediente = i.id_ingrediente;
@@ -222,3 +219,4 @@ FROM producto p;
 --
 -- Consultar totales:       SELECT * FROM vista_total_compra;
 -- Consultar disponibilidad: SELECT * FROM vista_disponibilidad;
+
