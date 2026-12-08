@@ -1,0 +1,6739 @@
+{
+ "categorias": [
+  {
+   "id_categoria": 1,
+   "nombre": "Café caliente",
+   "descripcion": "Bebidas preparadas con espresso o café filtrado que se sirven calientes, desde las más intensas hasta las más suaves con leche."
+  },
+  {
+   "id_categoria": 2,
+   "nombre": "Bebidas frías",
+   "descripcion": "Preparaciones heladas y refrescantes con café, frutas o leche, pensadas para los días de calor."
+  },
+  {
+   "id_categoria": 3,
+   "nombre": "Bebidas sin café",
+   "descripcion": "Chocolates, tés e infusiones para quienes prefieren evitar la cafeína o buscan un sabor más delicado."
+  },
+  {
+   "id_categoria": 4,
+   "nombre": "Panadería",
+   "descripcion": "Productos horneados cada mañana en la cafetería, como croissants, panes de queso y galletas, ideales para acompañar una bebida."
+  },
+  {
+   "id_categoria": 5,
+   "nombre": "Salados",
+   "descripcion": "Sándwiches, empanadas y opciones saladas para un desayuno completo o un almuerzo ligero."
+  },
+  {
+   "id_categoria": 6,
+   "nombre": "Postres",
+   "descripcion": "Tortas, cheesecakes y dulces de vitrina para cerrar la comida o darse un gusto a media tarde."
+  }
+ ],
+ "productos": [
+  {
+   "id_producto": 1,
+   "id_categoria": 1,
+   "nombre": "Espresso",
+   "precio": 4500,
+   "costo": 1200,
+   "descripcion": "Una dosis corta y concentrada de café de origen caldense, extraída a presión. Tiene cuerpo denso, crema color avellana y notas de cacao amargo. Se sirve en taza pequeña de cerámica precalentada para que conserve el calor. Es la opción más intensa del menú."
+  },
+  {
+   "id_producto": 2,
+   "id_categoria": 1,
+   "nombre": "Americano",
+   "precio": 5000,
+   "costo": 1300,
+   "descripcion": "Espresso alargado con agua caliente, de sabor limpio y menos intenso que un espresso solo. Conserva el aroma del grano tostado sin resultar pesado. Se sirve en taza grande y se puede pedir con leche aparte. Es una bebida ligera para acompañar el desayuno."
+  },
+  {
+   "id_producto": 3,
+   "id_categoria": 1,
+   "nombre": "Capuchino",
+   "precio": 7500,
+   "costo": 2600,
+   "descripcion": "Espresso con leche vaporizada y una capa gruesa de espuma cremosa. El sabor es equilibrado, con el café presente pero suavizado por la leche. Se decora con arte latte y un toque de cacao en polvo. Se sirve bien caliente en taza de cerámica."
+  },
+  {
+   "id_producto": 4,
+   "id_categoria": 1,
+   "nombre": "Latte",
+   "precio": 7800,
+   "costo": 2700,
+   "descripcion": "Bebida suave de espresso con abundante leche vaporizada y una capa delgada de espuma. Es menos intensa que el capuchino y tiene una textura sedosa. Se sirve en taza alta con arte latte. Es la opción ideal para quien no quiere un café fuerte."
+  },
+  {
+   "id_producto": 5,
+   "id_categoria": 1,
+   "nombre": "Latte de caramelo",
+   "precio": 9000,
+   "costo": 3300,
+   "descripcion": "Latte endulzado con salsa de caramelo de la casa y terminado con un hilo de caramelo sobre la espuma. Es una bebida cremosa y dulce, de sabor suave a café. Se sirve caliente en taza alta. Es una de las bebidas más pedidas por quienes prefieren algo dulce."
+  },
+  {
+   "id_producto": 6,
+   "id_categoria": 1,
+   "nombre": "Mocaccino",
+   "precio": 9200,
+   "costo": 3400,
+   "descripcion": "Mezcla de espresso, chocolate y leche vaporizada, coronada con crema batida. Combina el amargor del café con la dulzura del cacao. Tiene una textura espesa y se sirve en taza grande. Es una bebida reconfortante para las tardes frías."
+  },
+  {
+   "id_producto": 7,
+   "id_categoria": 1,
+   "nombre": "Flat white",
+   "precio": 8000,
+   "costo": 2900,
+   "descripcion": "Doble espresso con una capa fina de leche microespumada. Tiene más presencia de café que el latte, pero conserva una textura aterciopelada. Se sirve en taza mediana con un pequeño corazón de arte latte. Es la opción para quien quiere sentir el café sin que sea un espresso solo."
+  },
+  {
+   "id_producto": 8,
+   "id_categoria": 1,
+   "nombre": "Café de olla",
+   "precio": 6000,
+   "costo": 1800,
+   "descripcion": "Café tradicional preparado en olla con canela y azúcar, al estilo de las fincas cafeteras. Tiene un sabor dulce y especiado, con poca acidez. Se sirve en pocillo de barro para conservar el calor. Es una bebida que recuerda el desayuno de la casa de la abuela."
+  },
+  {
+   "id_producto": 9,
+   "id_categoria": 2,
+   "nombre": "Cold brew",
+   "precio": 8500,
+   "costo": 2500,
+   "descripcion": "Café extraído en frío durante dieciocho horas y servido sobre hielo. Es suave, con poca acidez y notas a chocolate y frutos secos. Se sirve en vaso alto de vidrio. Es una alternativa refrescante para quien quiere café sin amargor."
+  },
+  {
+   "id_producto": 10,
+   "id_categoria": 2,
+   "nombre": "Frappé de café",
+   "precio": 11000,
+   "costo": 3800,
+   "descripcion": "Bebida licuada de café, leche y hielo, coronada con crema batida. Tiene una textura granizada y un sabor dulce a café. Se sirve en vaso plástico grande con pitillo. Es una de las bebidas favoritas en los días de calor."
+  },
+  {
+   "id_producto": 11,
+   "id_categoria": 2,
+   "nombre": "Frappé de caramelo",
+   "precio": 11500,
+   "costo": 4000,
+   "descripcion": "Frappé cremoso de leche, hielo y salsa de caramelo, con crema batida y caramelo por encima. Tiene un toque de café muy suave, casi imperceptible. Es dulce y espeso, ideal como postre bebible. Se sirve frío en vaso grande."
+  },
+  {
+   "id_producto": 12,
+   "id_categoria": 2,
+   "nombre": "Latte helado",
+   "precio": 9000,
+   "costo": 3000,
+   "descripcion": "Espresso con leche fría servido sobre hielo. Es suave y refrescante, con el sabor del café atenuado por la leche. Se sirve en vaso alto de vidrio y se puede endulzar al gusto. Es la versión fría del latte para las tardes de calor."
+  },
+  {
+   "id_producto": 13,
+   "id_categoria": 2,
+   "nombre": "Limonada de coco",
+   "precio": 8500,
+   "costo": 3000,
+   "descripcion": "Limonada licuada con crema de coco, azúcar y hielo. Tiene una textura cremosa y un sabor tropical, entre ácido y dulce. Se sirve muy fría en vaso alto decorado con una rodaja de limón. Es una bebida sin café y muy refrescante."
+  },
+  {
+   "id_producto": 14,
+   "id_categoria": 2,
+   "nombre": "Malteada de vainilla",
+   "precio": 12000,
+   "costo": 4500,
+   "descripcion": "Malteada espesa de helado de vainilla y leche, coronada con crema batida. Es dulce, cremosa y muy fría. Se sirve en copa de vidrio con pitillo grueso. Es una opción sin café que gusta mucho a los niños."
+  },
+  {
+   "id_producto": 15,
+   "id_categoria": 3,
+   "nombre": "Chocolate caliente",
+   "precio": 7000,
+   "costo": 2200,
+   "descripcion": "Chocolate de mesa disuelto en leche entera y batido hasta hacer espuma. Es espeso, dulce y reconfortante. Se sirve muy caliente en taza grande. Es la bebida clásica sin café para las mañanas frías."
+  },
+  {
+   "id_producto": 16,
+   "id_categoria": 3,
+   "nombre": "Chocolate con queso",
+   "precio": 8500,
+   "costo": 2900,
+   "descripcion": "Chocolate caliente acompañado de cubos de queso campesino para derretir dentro de la taza. Combina lo dulce del cacao con lo salado del queso. Se sirve en taza grande con un plato de queso al lado. Es una tradición colombiana muy pedida en la tarde."
+  },
+  {
+   "id_producto": 17,
+   "id_categoria": 3,
+   "nombre": "Té chai latte",
+   "precio": 8500,
+   "costo": 2800,
+   "descripcion": "Té negro especiado con canela, cardamomo y jengibre, mezclado con leche vaporizada. Tiene un sabor aromático y ligeramente picante, sin la intensidad del café. Se sirve caliente en taza alta con canela espolvoreada. Es una alternativa suave para quien quiere evitar el café."
+  },
+  {
+   "id_producto": 18,
+   "id_categoria": 3,
+   "nombre": "Aromática de frutos rojos",
+   "precio": 5500,
+   "costo": 1500,
+   "descripcion": "Infusión caliente de fresas, moras y arándanos, endulzada con un poco de azúcar. Es ligera, frutal y sin cafeína. Se sirve en tetera de vidrio para ver el color de la fruta. Es una opción delicada para la noche."
+  },
+  {
+   "id_producto": 19,
+   "id_categoria": 3,
+   "nombre": "Matcha latte",
+   "precio": 10000,
+   "costo": 3900,
+   "descripcion": "Té verde matcha batido con leche vaporizada. Tiene un sabor herbal, ligeramente amargo y una textura cremosa. Se sirve en taza alta de color verde intenso. Es una bebida con cafeína suave y muchos antioxidantes."
+  },
+  {
+   "id_producto": 20,
+   "id_categoria": 4,
+   "nombre": "Croissant de mantequilla",
+   "precio": 5500,
+   "costo": 1900,
+   "descripcion": "Croissant hojaldrado horneado cada mañana con mantequilla. Es crujiente por fuera y suave por dentro. Se sirve tibio en plato pequeño. Es el acompañante más pedido con el café."
+  },
+  {
+   "id_producto": 21,
+   "id_categoria": 4,
+   "nombre": "Croissant de chocolate",
+   "precio": 7500,
+   "costo": 2800,
+   "descripcion": "Croissant hojaldrado relleno de barras de chocolate semiamargo. Al calentarlo, el chocolate se derrite en el centro. Se sirve tibio y espolvoreado con azúcar glas. Es una opción dulce para el desayuno."
+  },
+  {
+   "id_producto": 22,
+   "id_categoria": 4,
+   "nombre": "Pan de bono",
+   "precio": 3500,
+   "costo": 1000,
+   "descripcion": "Pan tradicional de almidón de yuca y queso, horneado en el momento. Es esponjoso, ligeramente salado y elástico por dentro. Se sirve caliente, recién salido del horno. Combina muy bien con chocolate o café con leche."
+  },
+  {
+   "id_producto": 23,
+   "id_categoria": 4,
+   "nombre": "Almojábana",
+   "precio": 3500,
+   "costo": 1000,
+   "descripcion": "Pan de queso y almidón de forma redonda, más suave y húmedo que el pan de bono. Tiene sabor a queso fresco. Se sirve tibio en canasta. Es un clásico del desayuno colombiano."
+  },
+  {
+   "id_producto": 24,
+   "id_categoria": 4,
+   "nombre": "Galleta de avena y chocolate",
+   "precio": 4500,
+   "costo": 1300,
+   "descripcion": "Galleta grande de avena con trozos de chocolate. Es crujiente en los bordes y blanda en el centro. Se sirve empacada o en plato. Es un antojo para acompañar una bebida a media tarde."
+  },
+  {
+   "id_producto": 25,
+   "id_categoria": 5,
+   "nombre": "Sándwich de pollo y pesto",
+   "precio": 16000,
+   "costo": 6500,
+   "descripcion": "Pan artesanal tostado relleno de pollo desmechado, pesto de albahaca y queso mozzarella. Es jugoso, con sabor herbal y un toque de ajo. Se sirve caliente con papas de paquete. Es la opción más completa para el almuerzo."
+  },
+  {
+   "id_producto": 26,
+   "id_categoria": 5,
+   "nombre": "Sándwich de queso fundido",
+   "precio": 13000,
+   "costo": 5000,
+   "descripcion": "Pan artesanal con mantequilla, relleno de una mezcla de quesos y tostado en plancha hasta derretir. Es crujiente por fuera y muy cremoso por dentro. Se sirve caliente partido en triángulos. Es sencillo y reconfortante."
+  },
+  {
+   "id_producto": 27,
+   "id_categoria": 5,
+   "nombre": "Empanada de pollo",
+   "precio": 4500,
+   "costo": 1500,
+   "descripcion": "Empanada horneada de masa de trigo rellena de pollo guisado con verduras. Tiene una masa dorada y un relleno jugoso. Se sirve caliente con ají de la casa. Es un snack salado rápido."
+  },
+  {
+   "id_producto": 28,
+   "id_categoria": 5,
+   "nombre": "Quiche de queso",
+   "precio": 12000,
+   "costo": 4600,
+   "descripcion": "Tarta salada de masa quebrada rellena de huevo, crema y queso gratinado. Es suave, cremosa y con borde crujiente. Se sirve en porción triangular, tibia. Es una opción salada para el brunch."
+  },
+  {
+   "id_producto": 29,
+   "id_categoria": 6,
+   "nombre": "Cheesecake de frutos rojos",
+   "precio": 12000,
+   "costo": 4500,
+   "descripcion": "Cheesecake horneado de queso crema sobre base de galleta, cubierto con salsa de frutos rojos. Es cremoso, con un contraste ácido de la fruta. Se sirve frío en plato de postre. Es uno de los postres más fotografiados de la vitrina."
+  },
+  {
+   "id_producto": 30,
+   "id_categoria": 6,
+   "nombre": "Torta de chocolate",
+   "precio": 11000,
+   "costo": 4000,
+   "descripcion": "Torta húmeda de chocolate con cobertura de ganache. Es intensa, dulce y esponjosa. Se sirve en porción generosa, a temperatura ambiente o tibia si se pide. Es el postre clásico para celebrar."
+  },
+  {
+   "id_producto": 31,
+   "id_categoria": 6,
+   "nombre": "Brownie con helado",
+   "precio": 13000,
+   "costo": 4800,
+   "descripcion": "Brownie tibio de chocolate con nueces, acompañado de una bola de helado de vainilla. Combina lo caliente y lo frío en un mismo plato. Se sirve con salsa de chocolate por encima. Es un postre para compartir."
+  },
+  {
+   "id_producto": 32,
+   "id_categoria": 6,
+   "nombre": "Tiramisú",
+   "precio": 13500,
+   "costo": 5200,
+   "descripcion": "Postre italiano de capas de bizcocho empapado en café y crema de queso mascarpone. Tiene sabor a café y cacao, con textura suave. Se sirve frío en recipiente de vidrio. Es el postre ideal para quien ama el café."
+  }
+ ],
+ "ingredientes": [
+  {
+   "id_ingrediente": 1,
+   "nombre": "Café en grano",
+   "descripcion": "Café arábica de Caldas, tostión media",
+   "unidad_medida": "g",
+   "costo_unitario": 60,
+   "cantidad": 9000
+  },
+  {
+   "id_ingrediente": 2,
+   "nombre": "Leche entera",
+   "descripcion": "Leche entera pasteurizada",
+   "unidad_medida": "ml",
+   "costo_unitario": 4,
+   "cantidad": 60000
+  },
+  {
+   "id_ingrediente": 3,
+   "nombre": "Azúcar",
+   "descripcion": null,
+   "unidad_medida": "g",
+   "costo_unitario": 4,
+   "cantidad": 15000
+  },
+  {
+   "id_ingrediente": 4,
+   "nombre": "Salsa de caramelo",
+   "descripcion": "Salsa de caramelo de la casa",
+   "unidad_medida": "ml",
+   "costo_unitario": 30,
+   "cantidad": 2500
+  },
+  {
+   "id_ingrediente": 5,
+   "nombre": "Chocolate de mesa",
+   "descripcion": "Chocolate de mesa con azúcar",
+   "unidad_medida": "g",
+   "costo_unitario": 40,
+   "cantidad": 6000
+  },
+  {
+   "id_ingrediente": 6,
+   "nombre": "Crema de leche",
+   "descripcion": null,
+   "unidad_medida": "ml",
+   "costo_unitario": 15,
+   "cantidad": 5000
+  },
+  {
+   "id_ingrediente": 7,
+   "nombre": "Hielo",
+   "descripcion": null,
+   "unidad_medida": "g",
+   "costo_unitario": 1,
+   "cantidad": 40000
+  },
+  {
+   "id_ingrediente": 8,
+   "nombre": "Helado de vainilla",
+   "descripcion": null,
+   "unidad_medida": "g",
+   "costo_unitario": 25,
+   "cantidad": 6000
+  },
+  {
+   "id_ingrediente": 9,
+   "nombre": "Té chai",
+   "descripcion": "Mezcla de té negro con especias",
+   "unidad_medida": "g",
+   "costo_unitario": 150,
+   "cantidad": 800
+  },
+  {
+   "id_ingrediente": 10,
+   "nombre": "Té matcha",
+   "descripcion": "Té verde matcha en polvo",
+   "unidad_medida": "g",
+   "costo_unitario": 500,
+   "cantidad": 10
+  },
+  {
+   "id_ingrediente": 11,
+   "nombre": "Frutos rojos",
+   "descripcion": "Mezcla de fresas, moras y arándanos",
+   "unidad_medida": "g",
+   "costo_unitario": 30,
+   "cantidad": 4000
+  },
+  {
+   "id_ingrediente": 12,
+   "nombre": "Harina de trigo",
+   "descripcion": null,
+   "unidad_medida": "g",
+   "costo_unitario": 4,
+   "cantidad": 20000
+  },
+  {
+   "id_ingrediente": 13,
+   "nombre": "Mantequilla",
+   "descripcion": null,
+   "unidad_medida": "g",
+   "costo_unitario": 30,
+   "cantidad": 5000
+  },
+  {
+   "id_ingrediente": 14,
+   "nombre": "Queso campesino",
+   "descripcion": "Queso campesino fresco",
+   "unidad_medida": "g",
+   "costo_unitario": 28,
+   "cantidad": 8000
+  },
+  {
+   "id_ingrediente": 15,
+   "nombre": "Huevo",
+   "descripcion": null,
+   "unidad_medida": "unidad",
+   "costo_unitario": 600,
+   "cantidad": 180
+  },
+  {
+   "id_ingrediente": 16,
+   "nombre": "Pollo",
+   "descripcion": null,
+   "unidad_medida": "g",
+   "costo_unitario": 22,
+   "cantidad": 5000
+  },
+  {
+   "id_ingrediente": 17,
+   "nombre": "Pan artesanal",
+   "descripcion": "Pan de masa madre",
+   "unidad_medida": "unidad",
+   "costo_unitario": 1500,
+   "cantidad": 40
+  },
+  {
+   "id_ingrediente": 18,
+   "nombre": "Crema de coco",
+   "descripcion": null,
+   "unidad_medida": "ml",
+   "costo_unitario": 20,
+   "cantidad": 3000
+  },
+  {
+   "id_ingrediente": 19,
+   "nombre": "Limón",
+   "descripcion": null,
+   "unidad_medida": "unidad",
+   "costo_unitario": 400,
+   "cantidad": 60
+  },
+  {
+   "id_ingrediente": 20,
+   "nombre": "Almidón de yuca",
+   "descripcion": "Almidón agrio de yuca",
+   "unidad_medida": "g",
+   "costo_unitario": 8,
+   "cantidad": 10000
+  }
+ ],
+ "producto_ingrediente": [
+  {
+   "id_producto": 1,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 2,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 3,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 3,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 180
+  },
+  {
+   "id_producto": 3,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 2
+  },
+  {
+   "id_producto": 4,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 4,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 220
+  },
+  {
+   "id_producto": 5,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 5,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 220
+  },
+  {
+   "id_producto": 5,
+   "id_ingrediente": 4,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 6,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 6,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 180
+  },
+  {
+   "id_producto": 6,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 20
+  },
+  {
+   "id_producto": 6,
+   "id_ingrediente": 6,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 7,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 36
+  },
+  {
+   "id_producto": 7,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 120
+  },
+  {
+   "id_producto": 8,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 20
+  },
+  {
+   "id_producto": 8,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 15
+  },
+  {
+   "id_producto": 9,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 9,
+   "id_ingrediente": 7,
+   "cantidad_requerida": 150
+  },
+  {
+   "id_producto": 10,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 10,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 150
+  },
+  {
+   "id_producto": 10,
+   "id_ingrediente": 7,
+   "cantidad_requerida": 200
+  },
+  {
+   "id_producto": 10,
+   "id_ingrediente": 6,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 10,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 15
+  },
+  {
+   "id_producto": 11,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 8
+  },
+  {
+   "id_producto": 11,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 150
+  },
+  {
+   "id_producto": 11,
+   "id_ingrediente": 7,
+   "cantidad_requerida": 200
+  },
+  {
+   "id_producto": 11,
+   "id_ingrediente": 4,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 11,
+   "id_ingrediente": 6,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 12,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 18
+  },
+  {
+   "id_producto": 12,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 200
+  },
+  {
+   "id_producto": 12,
+   "id_ingrediente": 7,
+   "cantidad_requerida": 150
+  },
+  {
+   "id_producto": 13,
+   "id_ingrediente": 19,
+   "cantidad_requerida": 2
+  },
+  {
+   "id_producto": 13,
+   "id_ingrediente": 18,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 13,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 20
+  },
+  {
+   "id_producto": 13,
+   "id_ingrediente": 7,
+   "cantidad_requerida": 200
+  },
+  {
+   "id_producto": 14,
+   "id_ingrediente": 8,
+   "cantidad_requerida": 150
+  },
+  {
+   "id_producto": 14,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 150
+  },
+  {
+   "id_producto": 14,
+   "id_ingrediente": 6,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 15,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 15,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 250
+  },
+  {
+   "id_producto": 16,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 16,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 250
+  },
+  {
+   "id_producto": 16,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 17,
+   "id_ingrediente": 9,
+   "cantidad_requerida": 5
+  },
+  {
+   "id_producto": 17,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 220
+  },
+  {
+   "id_producto": 18,
+   "id_ingrediente": 11,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 18,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 10
+  },
+  {
+   "id_producto": 19,
+   "id_ingrediente": 10,
+   "cantidad_requerida": 15
+  },
+  {
+   "id_producto": 19,
+   "id_ingrediente": 2,
+   "cantidad_requerida": 220
+  },
+  {
+   "id_producto": 20,
+   "id_ingrediente": 12,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 20,
+   "id_ingrediente": 13,
+   "cantidad_requerida": 25
+  },
+  {
+   "id_producto": 21,
+   "id_ingrediente": 12,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 21,
+   "id_ingrediente": 13,
+   "cantidad_requerida": 25
+  },
+  {
+   "id_producto": 21,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 15
+  },
+  {
+   "id_producto": 22,
+   "id_ingrediente": 20,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 22,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 22,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 23,
+   "id_ingrediente": 20,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 23,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 35
+  },
+  {
+   "id_producto": 23,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 24,
+   "id_ingrediente": 12,
+   "cantidad_requerida": 50
+  },
+  {
+   "id_producto": 24,
+   "id_ingrediente": 13,
+   "cantidad_requerida": 20
+  },
+  {
+   "id_producto": 24,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 20
+  },
+  {
+   "id_producto": 24,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 15
+  },
+  {
+   "id_producto": 24,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 25,
+   "id_ingrediente": 17,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 25,
+   "id_ingrediente": 16,
+   "cantidad_requerida": 120
+  },
+  {
+   "id_producto": 25,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 25,
+   "id_ingrediente": 13,
+   "cantidad_requerida": 10
+  },
+  {
+   "id_producto": 26,
+   "id_ingrediente": 17,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 26,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 100
+  },
+  {
+   "id_producto": 26,
+   "id_ingrediente": 13,
+   "cantidad_requerida": 15
+  },
+  {
+   "id_producto": 27,
+   "id_ingrediente": 12,
+   "cantidad_requerida": 50
+  },
+  {
+   "id_producto": 27,
+   "id_ingrediente": 16,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 28,
+   "id_ingrediente": 12,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 28,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 2
+  },
+  {
+   "id_producto": 28,
+   "id_ingrediente": 6,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 28,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 29,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 100
+  },
+  {
+   "id_producto": 29,
+   "id_ingrediente": 6,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 29,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 29,
+   "id_ingrediente": 11,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 29,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 30,
+   "id_ingrediente": 12,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 30,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 50
+  },
+  {
+   "id_producto": 30,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 30,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 30,
+   "id_ingrediente": 13,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 31,
+   "id_ingrediente": 5,
+   "cantidad_requerida": 40
+  },
+  {
+   "id_producto": 31,
+   "id_ingrediente": 12,
+   "cantidad_requerida": 30
+  },
+  {
+   "id_producto": 31,
+   "id_ingrediente": 13,
+   "cantidad_requerida": 25
+  },
+  {
+   "id_producto": 31,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 1
+  },
+  {
+   "id_producto": 31,
+   "id_ingrediente": 8,
+   "cantidad_requerida": 80
+  },
+  {
+   "id_producto": 32,
+   "id_ingrediente": 1,
+   "cantidad_requerida": 20
+  },
+  {
+   "id_producto": 32,
+   "id_ingrediente": 6,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 32,
+   "id_ingrediente": 14,
+   "cantidad_requerida": 60
+  },
+  {
+   "id_producto": 32,
+   "id_ingrediente": 3,
+   "cantidad_requerida": 25
+  },
+  {
+   "id_producto": 32,
+   "id_ingrediente": 15,
+   "cantidad_requerida": 1
+  }
+ ],
+ "proveedores": [
+  {
+   "id_proveedor": 1,
+   "nombre": "Café Origen Caldas",
+   "telefono": "3104567821",
+   "email": "ventas@cafeorigencaldas.co",
+   "direccion": "Vereda La Cabaña, Chinchiná"
+  },
+  {
+   "id_proveedor": 2,
+   "nombre": "Lácteos La Pradera",
+   "telefono": "3157788990",
+   "email": "pedidos@lacteoslapradera.co",
+   "direccion": "Km 3 vía Manizales–Neira"
+  },
+  {
+   "id_proveedor": 3,
+   "nombre": "Distribuidora Dulce Hogar",
+   "telefono": "6068812345",
+   "email": "contacto@dulcehogar.co",
+   "direccion": "Cra. 20 # 25-40, Manizales"
+  },
+  {
+   "id_proveedor": 4,
+   "nombre": "Frutas del Eje",
+   "telefono": "3209981122",
+   "email": "frutasdeleje@correo.co",
+   "direccion": "Galería de Manizales, local 112"
+  },
+  {
+   "id_proveedor": 5,
+   "nombre": "Hojas & Té Importadores",
+   "telefono": "3012233445",
+   "email": "info@hojasyte.co",
+   "direccion": "Calle 65 # 23-10, Manizales"
+  },
+  {
+   "id_proveedor": 6,
+   "nombre": "Avícola San José",
+   "telefono": "3116655443",
+   "email": "ventas@avicolasanjose.co",
+   "direccion": "Vía al Magdalena, Manizales"
+  }
+ ],
+ "proveedor_ingrediente": [
+  {
+   "id_proveedor": 1,
+   "id_ingrediente": 1,
+   "precio": 58,
+   "tiempo_entrega": 2
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 1,
+   "precio": 65,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 2,
+   "id_ingrediente": 2,
+   "precio": 4,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 2,
+   "id_ingrediente": 6,
+   "precio": 14,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 2,
+   "id_ingrediente": 8,
+   "precio": 24,
+   "tiempo_entrega": 2
+  },
+  {
+   "id_proveedor": 2,
+   "id_ingrediente": 13,
+   "precio": 29,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 2,
+   "id_ingrediente": 14,
+   "precio": 27,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 3,
+   "precio": 4,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 4,
+   "precio": 31,
+   "tiempo_entrega": 2
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 5,
+   "precio": 39,
+   "tiempo_entrega": 2
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 12,
+   "precio": 4,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 20,
+   "precio": 8,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 17,
+   "precio": 1500,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 7,
+   "precio": 1,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 13,
+   "precio": 32,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 3,
+   "id_ingrediente": 15,
+   "precio": 650,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 4,
+   "id_ingrediente": 11,
+   "precio": 29,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 4,
+   "id_ingrediente": 19,
+   "precio": 380,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 4,
+   "id_ingrediente": 18,
+   "precio": 21,
+   "tiempo_entrega": 2
+  },
+  {
+   "id_proveedor": 5,
+   "id_ingrediente": 9,
+   "precio": 145,
+   "tiempo_entrega": 5
+  },
+  {
+   "id_proveedor": 5,
+   "id_ingrediente": 10,
+   "precio": 480,
+   "tiempo_entrega": 7
+  },
+  {
+   "id_proveedor": 6,
+   "id_ingrediente": 16,
+   "precio": 21,
+   "tiempo_entrega": 1
+  },
+  {
+   "id_proveedor": 6,
+   "id_ingrediente": 15,
+   "precio": 580,
+   "tiempo_entrega": 1
+  }
+ ],
+ "empleados": [
+  {
+   "id_empleado": 1,
+   "nombre": "Laura Gómez",
+   "email": "laura.gomez@aromaycrema.co",
+   "cargo": "administrador",
+   "fecha_ingreso": "2023-02-01"
+  },
+  {
+   "id_empleado": 2,
+   "nombre": "Andrés Ríos",
+   "email": "andres.rios@aromaycrema.co",
+   "cargo": "cajero",
+   "fecha_ingreso": "2024-05-15"
+  },
+  {
+   "id_empleado": 3,
+   "nombre": "Camila Torres",
+   "email": "camila.torres@aromaycrema.co",
+   "cargo": "cajero",
+   "fecha_ingreso": "2025-01-10"
+  },
+  {
+   "id_empleado": 4,
+   "nombre": "Julián Ospina",
+   "email": "julian.ospina@aromaycrema.co",
+   "cargo": "administrador",
+   "fecha_ingreso": "2023-08-20"
+  }
+ ],
+ "clientes": [
+  {
+   "id_cliente": 1,
+   "nombre": "Mariana López",
+   "email": "mariana.lopez@correo.co",
+   "telefono": "3001112233",
+   "preferencias": "Prefiero bebidas suaves y cremosas, no me gusta el café muy amargo. Casi siempre pido algo con caramelo."
+  },
+  {
+   "id_cliente": 2,
+   "nombre": "Santiago Herrera",
+   "email": "santiago.h@correo.co",
+   "telefono": "3002223344",
+   "preferencias": "Me gusta el café fuerte y sin azúcar. Siempre busco algo intenso para empezar el día."
+  },
+  {
+   "id_cliente": 3,
+   "nombre": "Valentina Castro",
+   "email": "vale.castro@correo.co",
+   "telefono": "3003334455",
+   "preferencias": "No tomo café, prefiero chocolates e infusiones. Me encantan los postres con frutos rojos."
+  },
+  {
+   "id_cliente": 4,
+   "nombre": "Juan Pablo Mejía",
+   "email": "jp.mejia@correo.co",
+   "telefono": "3004445566",
+   "preferencias": "Busco opciones saladas y rápidas para el almuerzo. Tomo americano con todo."
+  },
+  {
+   "id_cliente": 5,
+   "nombre": "Daniela Restrepo",
+   "email": "dani.restrepo@correo.co",
+   "telefono": "3005556677",
+   "preferencias": "Soy intolerante al calor, siempre pido bebidas frías. Me gusta lo dulce pero no empalagoso."
+  },
+  {
+   "id_cliente": 6,
+   "nombre": "Felipe Arango",
+   "email": "felipe.arango@correo.co",
+   "telefono": "3006667788",
+   "preferencias": "Me gusta probar cosas nuevas, sobre todo tés y bebidas con especias."
+  },
+  {
+   "id_cliente": 7,
+   "nombre": "Isabela Montoya",
+   "email": "isa.montoya@correo.co",
+   "telefono": "3007778899",
+   "preferencias": "Prefiero algo suave y no muy amargo. Me gusta que la bebida llegue bien caliente."
+  },
+  {
+   "id_cliente": 8,
+   "nombre": "Tomás Giraldo",
+   "email": "tomas.giraldo@correo.co",
+   "telefono": "3008889900",
+   "preferencias": "Soy fanático del chocolate en todas sus formas. Postres y bebidas con cacao."
+  },
+  {
+   "id_cliente": 9,
+   "nombre": "Sofía Ramírez",
+   "email": "sofia.ramirez@correo.co",
+   "telefono": null,
+   "preferencias": "Cuido el azúcar, prefiero bebidas sin endulzar y opciones ligeras."
+  },
+  {
+   "id_cliente": 10,
+   "nombre": "Alejandro Vélez",
+   "email": "alejo.velez@correo.co",
+   "telefono": "3109990011",
+   "preferencias": "Desayuno en la cafetería casi todos los días: pan de bono y un café con leche."
+  },
+  {
+   "id_cliente": 11,
+   "nombre": "Camila Duque",
+   "email": "camila.duque@correo.co",
+   "telefono": "3101112244",
+   "preferencias": "Me encantan las bebidas frías con café y los frappés. Mientras más crema, mejor."
+  },
+  {
+   "id_cliente": 12,
+   "nombre": "Sebastián Ocampo",
+   "email": "sebas.ocampo@correo.co",
+   "telefono": "3102223355",
+   "preferencias": "Valoro mucho la presentación y el arte latte. Me gusta el café de especialidad."
+  },
+  {
+   "id_cliente": 13,
+   "nombre": "Laura Cardona",
+   "email": "laura.cardona@correo.co",
+   "telefono": "3103334466",
+   "preferencias": "Prefiero bebidas tradicionales colombianas, como el chocolate con queso o el café de olla."
+  },
+  {
+   "id_cliente": 14,
+   "nombre": "Nicolás Zuluaga",
+   "email": "nico.zuluaga@correo.co",
+   "telefono": null,
+   "preferencias": "Estudio en la cafetería y pido bebidas grandes que me duren varias horas."
+  },
+  {
+   "id_cliente": 15,
+   "nombre": "Manuela Salazar",
+   "email": "manu.salazar@correo.co",
+   "telefono": "3105556688",
+   "preferencias": "No como gluten cuando puedo evitarlo y prefiero opciones con queso o huevo."
+  },
+  {
+   "id_cliente": 16,
+   "nombre": "David Henao",
+   "email": "david.henao@correo.co",
+   "telefono": "3106667799",
+   "preferencias": "Me gusta el café negro y los postres con sabor a café, como el tiramisú."
+  },
+  {
+   "id_cliente": 17,
+   "nombre": "Gabriela Rincón",
+   "email": "gabi.rincon@correo.co",
+   "telefono": "3107778800",
+   "preferencias": "Busco bebidas refrescantes y frutales para la tarde, sin café."
+  },
+  {
+   "id_cliente": 18,
+   "nombre": "Mateo Agudelo",
+   "email": "mateo.agudelo@correo.co",
+   "telefono": "3108889911",
+   "preferencias": "Vengo con mis hijos; buscamos malteadas, chocolates y algo dulce para compartir."
+  },
+  {
+   "id_cliente": 19,
+   "nombre": "Paula Quintero",
+   "email": "paula.quintero@correo.co",
+   "telefono": "3109990022",
+   "preferencias": "Me gustan los lattes con leche espumosa y las bebidas con canela."
+  },
+  {
+   "id_cliente": 20,
+   "nombre": "Esteban Marín",
+   "email": "esteban.marin@correo.co",
+   "telefono": null,
+   "preferencias": "Prefiero almuerzos salados y abundantes. No me interesa mucho lo dulce."
+  },
+  {
+   "id_cliente": 21,
+   "nombre": "Natalia Franco",
+   "email": "nata.franco@correo.co",
+   "telefono": "3111112233",
+   "preferencias": "Me encantan los croissants y los postres horneados. Tomo capuchino casi siempre."
+  },
+  {
+   "id_cliente": 22,
+   "nombre": "Carlos Betancur",
+   "email": "carlos.betancur@correo.co",
+   "telefono": "3112223344",
+   "preferencias": "Pido cold brew o americano. No me gusta la leche en el café."
+  },
+  {
+   "id_cliente": 23,
+   "nombre": "Juliana Patiño",
+   "email": "juli.patino@correo.co",
+   "telefono": "3113334455",
+   "preferencias": "Me gusta el té verde y las bebidas saludables. Evito las cremas batidas."
+  },
+  {
+   "id_cliente": 24,
+   "nombre": "Ricardo Uribe",
+   "email": "ricardo.uribe@correo.co",
+   "telefono": "3114445566",
+   "preferencias": "Busco buena relación entre precio y porción. Me gusta el pan recién horneado."
+  }
+ ],
+ "ventas": [
+  {
+   "id_venta": 1,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-01 10:13",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 2,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-01 11:10",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 3,
+   "id_cliente": 7,
+   "id_empleado": 2,
+   "fecha": "2026-09-01 11:39",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 4,
+   "id_cliente": 16,
+   "id_empleado": 3,
+   "fecha": "2026-09-01 12:52",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 5,
+   "id_cliente": 5,
+   "id_empleado": 3,
+   "fecha": "2026-09-01 16:33",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 6,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-02 09:38",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 7,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-02 12:36",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 8,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-03 17:25",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 9,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-04 08:12",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 10,
+   "id_cliente": 21,
+   "id_empleado": 3,
+   "fecha": "2026-09-04 09:11",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 11,
+   "id_cliente": 4,
+   "id_empleado": 2,
+   "fecha": "2026-09-04 11:26",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 12,
+   "id_cliente": 6,
+   "id_empleado": 2,
+   "fecha": "2026-09-04 12:26",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 13,
+   "id_cliente": 18,
+   "id_empleado": 3,
+   "fecha": "2026-09-04 17:45",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 14,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-04 18:18",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 15,
+   "id_cliente": 13,
+   "id_empleado": 2,
+   "fecha": "2026-09-06 11:45",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 16,
+   "id_cliente": 16,
+   "id_empleado": 2,
+   "fecha": "2026-09-07 15:22",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 17,
+   "id_cliente": 12,
+   "id_empleado": 3,
+   "fecha": "2026-09-08 18:45",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 18,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-09 07:56",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 19,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-09 08:50",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 20,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-09 11:48",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 21,
+   "id_cliente": 12,
+   "id_empleado": 2,
+   "fecha": "2026-09-09 12:19",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 22,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-10 08:19",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 23,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-11 16:49",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 24,
+   "id_cliente": 15,
+   "id_empleado": 2,
+   "fecha": "2026-09-12 07:22",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 25,
+   "id_cliente": 14,
+   "id_empleado": 3,
+   "fecha": "2026-09-12 13:57",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 26,
+   "id_cliente": 23,
+   "id_empleado": 2,
+   "fecha": "2026-09-13 07:34",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 27,
+   "id_cliente": 2,
+   "id_empleado": 3,
+   "fecha": "2026-09-13 12:37",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 28,
+   "id_cliente": 21,
+   "id_empleado": 2,
+   "fecha": "2026-09-14 09:06",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 29,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-14 10:55",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 30,
+   "id_cliente": 19,
+   "id_empleado": 3,
+   "fecha": "2026-09-14 13:51",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 31,
+   "id_cliente": 16,
+   "id_empleado": 3,
+   "fecha": "2026-09-14 18:04",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 32,
+   "id_cliente": 10,
+   "id_empleado": 2,
+   "fecha": "2026-09-15 16:01",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 33,
+   "id_cliente": 20,
+   "id_empleado": 2,
+   "fecha": "2026-09-16 08:02",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 34,
+   "id_cliente": 23,
+   "id_empleado": 2,
+   "fecha": "2026-09-16 08:17",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 35,
+   "id_cliente": 8,
+   "id_empleado": 3,
+   "fecha": "2026-09-16 16:02",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 36,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-17 07:01",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 37,
+   "id_cliente": 24,
+   "id_empleado": 2,
+   "fecha": "2026-09-17 09:11",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 38,
+   "id_cliente": 6,
+   "id_empleado": 3,
+   "fecha": "2026-09-17 10:34",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 39,
+   "id_cliente": 19,
+   "id_empleado": 3,
+   "fecha": "2026-09-17 12:26",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 40,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-18 16:18",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 41,
+   "id_cliente": 16,
+   "id_empleado": 2,
+   "fecha": "2026-09-19 14:56",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 42,
+   "id_cliente": 9,
+   "id_empleado": 3,
+   "fecha": "2026-09-19 15:40",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 43,
+   "id_cliente": 20,
+   "id_empleado": 3,
+   "fecha": "2026-09-19 16:33",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 44,
+   "id_cliente": 3,
+   "id_empleado": 3,
+   "fecha": "2026-09-19 18:24",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 45,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-20 10:35",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 46,
+   "id_cliente": 13,
+   "id_empleado": 3,
+   "fecha": "2026-09-20 11:54",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 47,
+   "id_cliente": 23,
+   "id_empleado": 3,
+   "fecha": "2026-09-20 17:51",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 48,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-20 19:38",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 49,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-21 13:16",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 50,
+   "id_cliente": 23,
+   "id_empleado": 3,
+   "fecha": "2026-09-21 16:51",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 51,
+   "id_cliente": 5,
+   "id_empleado": 3,
+   "fecha": "2026-09-22 07:54",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 52,
+   "id_cliente": 3,
+   "id_empleado": 3,
+   "fecha": "2026-09-22 15:55",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 53,
+   "id_cliente": 11,
+   "id_empleado": 3,
+   "fecha": "2026-09-23 10:51",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 54,
+   "id_cliente": 15,
+   "id_empleado": 3,
+   "fecha": "2026-09-23 12:33",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 55,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-23 13:05",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 56,
+   "id_cliente": 12,
+   "id_empleado": 2,
+   "fecha": "2026-09-24 17:40",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 57,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-25 11:47",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 58,
+   "id_cliente": 14,
+   "id_empleado": 2,
+   "fecha": "2026-09-25 17:30",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 59,
+   "id_cliente": 12,
+   "id_empleado": 3,
+   "fecha": "2026-09-26 11:44",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 60,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-26 14:03",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 61,
+   "id_cliente": 2,
+   "id_empleado": 2,
+   "fecha": "2026-09-26 17:58",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 62,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-27 11:07",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 63,
+   "id_cliente": 6,
+   "id_empleado": 2,
+   "fecha": "2026-09-27 17:27",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 64,
+   "id_cliente": 1,
+   "id_empleado": 3,
+   "fecha": "2026-09-27 19:29",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 65,
+   "id_cliente": 20,
+   "id_empleado": 2,
+   "fecha": "2026-09-28 07:29",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 66,
+   "id_cliente": 3,
+   "id_empleado": 2,
+   "fecha": "2026-09-28 18:12",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 67,
+   "id_cliente": 22,
+   "id_empleado": 3,
+   "fecha": "2026-09-29 09:20",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 68,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-29 11:39",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 69,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-09-29 11:39",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 70,
+   "id_cliente": 18,
+   "id_empleado": 2,
+   "fecha": "2026-09-29 14:37",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 71,
+   "id_cliente": 2,
+   "id_empleado": 2,
+   "fecha": "2026-09-29 17:32",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 72,
+   "id_cliente": 14,
+   "id_empleado": 3,
+   "fecha": "2026-09-29 18:40",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 73,
+   "id_cliente": 7,
+   "id_empleado": 3,
+   "fecha": "2026-09-30 07:05",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 74,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-09-30 10:47",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 75,
+   "id_cliente": 10,
+   "id_empleado": 3,
+   "fecha": "2026-10-01 15:20",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 76,
+   "id_cliente": 8,
+   "id_empleado": 2,
+   "fecha": "2026-10-01 17:23",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 77,
+   "id_cliente": 15,
+   "id_empleado": 3,
+   "fecha": "2026-10-02 09:32",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 78,
+   "id_cliente": 1,
+   "id_empleado": 3,
+   "fecha": "2026-10-02 10:03",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 79,
+   "id_cliente": 9,
+   "id_empleado": 3,
+   "fecha": "2026-10-03 08:00",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 80,
+   "id_cliente": 13,
+   "id_empleado": 3,
+   "fecha": "2026-10-03 12:59",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 81,
+   "id_cliente": 19,
+   "id_empleado": 2,
+   "fecha": "2026-10-05 17:35",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 82,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-05 17:59",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 83,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-06 08:45",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 84,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-06 10:29",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 85,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-06 14:33",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 86,
+   "id_cliente": 13,
+   "id_empleado": 3,
+   "fecha": "2026-10-07 11:18",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 87,
+   "id_cliente": 1,
+   "id_empleado": 3,
+   "fecha": "2026-10-07 16:25",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 88,
+   "id_cliente": 10,
+   "id_empleado": 3,
+   "fecha": "2026-10-08 15:18",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 89,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-08 15:34",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 90,
+   "id_cliente": 23,
+   "id_empleado": 3,
+   "fecha": "2026-10-08 18:48",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 91,
+   "id_cliente": 10,
+   "id_empleado": 3,
+   "fecha": "2026-10-09 14:41",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 92,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-10 07:06",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 93,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-10 19:27",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 94,
+   "id_cliente": 9,
+   "id_empleado": 2,
+   "fecha": "2026-10-11 09:40",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 95,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-11 10:01",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 96,
+   "id_cliente": 13,
+   "id_empleado": 2,
+   "fecha": "2026-10-11 12:02",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 97,
+   "id_cliente": 4,
+   "id_empleado": 2,
+   "fecha": "2026-10-11 15:32",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 98,
+   "id_cliente": 12,
+   "id_empleado": 3,
+   "fecha": "2026-10-11 16:30",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 99,
+   "id_cliente": 14,
+   "id_empleado": 2,
+   "fecha": "2026-10-11 16:57",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 100,
+   "id_cliente": 23,
+   "id_empleado": 2,
+   "fecha": "2026-10-12 11:43",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 101,
+   "id_cliente": 5,
+   "id_empleado": 2,
+   "fecha": "2026-10-13 10:29",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 102,
+   "id_cliente": 19,
+   "id_empleado": 3,
+   "fecha": "2026-10-13 10:46",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 103,
+   "id_cliente": 20,
+   "id_empleado": 3,
+   "fecha": "2026-10-13 17:34",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 104,
+   "id_cliente": 24,
+   "id_empleado": 3,
+   "fecha": "2026-10-13 18:09",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 105,
+   "id_cliente": 15,
+   "id_empleado": 2,
+   "fecha": "2026-10-15 15:52",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 106,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-15 19:16",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 107,
+   "id_cliente": 12,
+   "id_empleado": 3,
+   "fecha": "2026-10-16 14:40",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 108,
+   "id_cliente": 6,
+   "id_empleado": 2,
+   "fecha": "2026-10-16 15:43",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 109,
+   "id_cliente": 14,
+   "id_empleado": 2,
+   "fecha": "2026-10-16 17:21",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 110,
+   "id_cliente": 10,
+   "id_empleado": 3,
+   "fecha": "2026-10-17 13:00",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 111,
+   "id_cliente": 16,
+   "id_empleado": 3,
+   "fecha": "2026-10-18 08:12",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 112,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-18 15:55",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 113,
+   "id_cliente": 19,
+   "id_empleado": 2,
+   "fecha": "2026-10-18 19:13",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 114,
+   "id_cliente": 4,
+   "id_empleado": 2,
+   "fecha": "2026-10-19 10:19",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 115,
+   "id_cliente": 19,
+   "id_empleado": 3,
+   "fecha": "2026-10-19 12:05",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 116,
+   "id_cliente": 19,
+   "id_empleado": 2,
+   "fecha": "2026-10-19 14:33",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 117,
+   "id_cliente": 6,
+   "id_empleado": 3,
+   "fecha": "2026-10-20 15:54",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 118,
+   "id_cliente": 7,
+   "id_empleado": 3,
+   "fecha": "2026-10-21 08:29",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 119,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-21 10:52",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 120,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-23 12:35",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 121,
+   "id_cliente": 17,
+   "id_empleado": 2,
+   "fecha": "2026-10-23 13:51",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 122,
+   "id_cliente": 18,
+   "id_empleado": 3,
+   "fecha": "2026-10-24 08:24",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 123,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-25 08:28",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 124,
+   "id_cliente": 11,
+   "id_empleado": 2,
+   "fecha": "2026-10-25 11:44",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 125,
+   "id_cliente": 9,
+   "id_empleado": 3,
+   "fecha": "2026-10-25 19:24",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 126,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-26 14:59",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 127,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-27 09:22",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 128,
+   "id_cliente": 5,
+   "id_empleado": 2,
+   "fecha": "2026-10-27 18:36",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 129,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-27 19:03",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 130,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-28 07:12",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 131,
+   "id_cliente": 15,
+   "id_empleado": 2,
+   "fecha": "2026-10-28 16:10",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 132,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-29 08:43",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 133,
+   "id_cliente": 5,
+   "id_empleado": 2,
+   "fecha": "2026-10-29 09:11",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 134,
+   "id_cliente": 12,
+   "id_empleado": 2,
+   "fecha": "2026-10-29 13:38",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 135,
+   "id_cliente": 23,
+   "id_empleado": 2,
+   "fecha": "2026-10-29 16:06",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 136,
+   "id_cliente": 19,
+   "id_empleado": 3,
+   "fecha": "2026-10-29 17:25",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 137,
+   "id_cliente": 9,
+   "id_empleado": 2,
+   "fecha": "2026-10-30 08:14",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 138,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-30 08:58",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 139,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-10-30 10:16",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 140,
+   "id_cliente": 20,
+   "id_empleado": 2,
+   "fecha": "2026-10-30 13:43",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 141,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-31 12:11",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 142,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-10-31 13:07",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 143,
+   "id_cliente": 19,
+   "id_empleado": 2,
+   "fecha": "2026-11-01 15:33",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 144,
+   "id_cliente": 1,
+   "id_empleado": 3,
+   "fecha": "2026-11-01 19:23",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 145,
+   "id_cliente": 7,
+   "id_empleado": 3,
+   "fecha": "2026-11-02 08:46",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 146,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-02 18:27",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 147,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-05 10:02",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 148,
+   "id_cliente": 8,
+   "id_empleado": 2,
+   "fecha": "2026-11-05 12:26",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 149,
+   "id_cliente": 8,
+   "id_empleado": 2,
+   "fecha": "2026-11-05 12:56",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 150,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-05 13:47",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 151,
+   "id_cliente": 18,
+   "id_empleado": 3,
+   "fecha": "2026-11-06 10:53",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 152,
+   "id_cliente": 21,
+   "id_empleado": 3,
+   "fecha": "2026-11-06 19:47",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 153,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-07 09:33",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 154,
+   "id_cliente": 14,
+   "id_empleado": 3,
+   "fecha": "2026-11-07 13:24",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 155,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-07 14:18",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 156,
+   "id_cliente": 12,
+   "id_empleado": 2,
+   "fecha": "2026-11-08 09:46",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 157,
+   "id_cliente": 18,
+   "id_empleado": 3,
+   "fecha": "2026-11-08 11:18",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 158,
+   "id_cliente": 6,
+   "id_empleado": 3,
+   "fecha": "2026-11-08 13:46",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 159,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-08 15:07",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 160,
+   "id_cliente": 14,
+   "id_empleado": 2,
+   "fecha": "2026-11-09 07:49",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 161,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-09 18:38",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 162,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-10 08:54",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 163,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-11 14:00",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 164,
+   "id_cliente": 22,
+   "id_empleado": 3,
+   "fecha": "2026-11-11 16:59",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 165,
+   "id_cliente": 22,
+   "id_empleado": 3,
+   "fecha": "2026-11-12 12:32",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 166,
+   "id_cliente": 7,
+   "id_empleado": 3,
+   "fecha": "2026-11-14 07:52",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 167,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-14 12:36",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 168,
+   "id_cliente": 11,
+   "id_empleado": 3,
+   "fecha": "2026-11-14 17:39",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 169,
+   "id_cliente": 15,
+   "id_empleado": 2,
+   "fecha": "2026-11-15 08:06",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 170,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-15 10:58",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 171,
+   "id_cliente": 5,
+   "id_empleado": 3,
+   "fecha": "2026-11-15 15:13",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 172,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-16 16:21",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 173,
+   "id_cliente": 17,
+   "id_empleado": 3,
+   "fecha": "2026-11-16 19:31",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 174,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-17 18:11",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 175,
+   "id_cliente": 1,
+   "id_empleado": 3,
+   "fecha": "2026-11-18 08:07",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 176,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-18 19:11",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 177,
+   "id_cliente": 22,
+   "id_empleado": 2,
+   "fecha": "2026-11-19 09:10",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 178,
+   "id_cliente": 15,
+   "id_empleado": 3,
+   "fecha": "2026-11-19 13:30",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 179,
+   "id_cliente": 16,
+   "id_empleado": 2,
+   "fecha": "2026-11-19 13:30",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 180,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-20 07:17",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 181,
+   "id_cliente": 7,
+   "id_empleado": 2,
+   "fecha": "2026-11-20 19:45",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 182,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-21 07:58",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 183,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-21 08:16",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 184,
+   "id_cliente": 13,
+   "id_empleado": 2,
+   "fecha": "2026-11-21 14:43",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 185,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-21 15:22",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 186,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-21 17:09",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 187,
+   "id_cliente": 12,
+   "id_empleado": 2,
+   "fecha": "2026-11-22 12:59",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 188,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-22 13:39",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 189,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-22 14:23",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 190,
+   "id_cliente": 18,
+   "id_empleado": 3,
+   "fecha": "2026-11-22 15:44",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 191,
+   "id_cliente": 7,
+   "id_empleado": 2,
+   "fecha": "2026-11-23 17:30",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 192,
+   "id_cliente": 2,
+   "id_empleado": 3,
+   "fecha": "2026-11-24 10:36",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 193,
+   "id_cliente": 11,
+   "id_empleado": 2,
+   "fecha": "2026-11-24 12:23",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 194,
+   "id_cliente": 14,
+   "id_empleado": 2,
+   "fecha": "2026-11-24 13:12",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 195,
+   "id_cliente": 5,
+   "id_empleado": 2,
+   "fecha": "2026-11-24 16:03",
+   "metodo_pago": "tarjeta"
+  },
+  {
+   "id_venta": 196,
+   "id_cliente": 23,
+   "id_empleado": 2,
+   "fecha": "2026-11-26 07:08",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 197,
+   "id_cliente": 18,
+   "id_empleado": 3,
+   "fecha": "2026-11-26 12:23",
+   "metodo_pago": "transferencia"
+  },
+  {
+   "id_venta": 198,
+   "id_cliente": null,
+   "id_empleado": 2,
+   "fecha": "2026-11-27 12:34",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 199,
+   "id_cliente": null,
+   "id_empleado": 3,
+   "fecha": "2026-11-27 19:38",
+   "metodo_pago": "efectivo"
+  },
+  {
+   "id_venta": 200,
+   "id_cliente": 15,
+   "id_empleado": 3,
+   "fecha": "2026-11-28 18:50",
+   "metodo_pago": "tarjeta"
+  }
+ ],
+ "detalle_venta": [
+  {
+   "id_detalle": 1,
+   "id_venta": 1,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 2,
+   "id_venta": 1,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 3,
+   "id_venta": 2,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 4,
+   "id_venta": 2,
+   "id_producto": 28,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 5,
+   "id_venta": 2,
+   "id_producto": 11,
+   "cantidad": 1,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 6,
+   "id_venta": 3,
+   "id_producto": 27,
+   "cantidad": 3,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 7,
+   "id_venta": 3,
+   "id_producto": 2,
+   "cantidad": 3,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 8,
+   "id_venta": 4,
+   "id_producto": 11,
+   "cantidad": 1,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 9,
+   "id_venta": 4,
+   "id_producto": 2,
+   "cantidad": 2,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 10,
+   "id_venta": 5,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 11,
+   "id_venta": 5,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 12,
+   "id_venta": 5,
+   "id_producto": 1,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 13,
+   "id_venta": 6,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 14,
+   "id_venta": 6,
+   "id_producto": 21,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 15,
+   "id_venta": 6,
+   "id_producto": 9,
+   "cantidad": 3,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 16,
+   "id_venta": 7,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 17,
+   "id_venta": 8,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 18,
+   "id_venta": 8,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 19,
+   "id_venta": 9,
+   "id_producto": 9,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 20,
+   "id_venta": 10,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 21,
+   "id_venta": 10,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 22,
+   "id_venta": 11,
+   "id_producto": 17,
+   "cantidad": 2,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 23,
+   "id_venta": 11,
+   "id_producto": 31,
+   "cantidad": 3,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 24,
+   "id_venta": 12,
+   "id_producto": 9,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 25,
+   "id_venta": 12,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 26,
+   "id_venta": 12,
+   "id_producto": 1,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 27,
+   "id_venta": 13,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 28,
+   "id_venta": 13,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 29,
+   "id_venta": 14,
+   "id_producto": 12,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 30,
+   "id_venta": 14,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 31,
+   "id_venta": 15,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 32,
+   "id_venta": 15,
+   "id_producto": 5,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 33,
+   "id_venta": 16,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 34,
+   "id_venta": 16,
+   "id_producto": 10,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 35,
+   "id_venta": 16,
+   "id_producto": 4,
+   "cantidad": 2,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 36,
+   "id_venta": 17,
+   "id_producto": 8,
+   "cantidad": 1,
+   "precio_unitario": 6000
+  },
+  {
+   "id_detalle": 37,
+   "id_venta": 17,
+   "id_producto": 21,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 38,
+   "id_venta": 18,
+   "id_producto": 19,
+   "cantidad": 3,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 39,
+   "id_venta": 19,
+   "id_producto": 2,
+   "cantidad": 3,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 40,
+   "id_venta": 19,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 41,
+   "id_venta": 19,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 42,
+   "id_venta": 20,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 43,
+   "id_venta": 20,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 44,
+   "id_venta": 21,
+   "id_producto": 13,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 45,
+   "id_venta": 21,
+   "id_producto": 16,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 46,
+   "id_venta": 22,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 47,
+   "id_venta": 22,
+   "id_producto": 1,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 48,
+   "id_venta": 23,
+   "id_producto": 27,
+   "cantidad": 3,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 49,
+   "id_venta": 23,
+   "id_producto": 5,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 50,
+   "id_venta": 24,
+   "id_producto": 28,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 51,
+   "id_venta": 24,
+   "id_producto": 31,
+   "cantidad": 2,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 52,
+   "id_venta": 25,
+   "id_producto": 2,
+   "cantidad": 2,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 53,
+   "id_venta": 25,
+   "id_producto": 12,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 54,
+   "id_venta": 25,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 55,
+   "id_venta": 26,
+   "id_producto": 11,
+   "cantidad": 2,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 56,
+   "id_venta": 26,
+   "id_producto": 15,
+   "cantidad": 2,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 57,
+   "id_venta": 27,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 58,
+   "id_venta": 28,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 59,
+   "id_venta": 29,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 60,
+   "id_venta": 29,
+   "id_producto": 7,
+   "cantidad": 2,
+   "precio_unitario": 8000
+  },
+  {
+   "id_detalle": 61,
+   "id_venta": 30,
+   "id_producto": 23,
+   "cantidad": 1,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 62,
+   "id_venta": 30,
+   "id_producto": 14,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 63,
+   "id_venta": 30,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 64,
+   "id_venta": 31,
+   "id_producto": 13,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 65,
+   "id_venta": 31,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 66,
+   "id_venta": 32,
+   "id_producto": 22,
+   "cantidad": 1,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 67,
+   "id_venta": 32,
+   "id_producto": 2,
+   "cantidad": 3,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 68,
+   "id_venta": 32,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 69,
+   "id_venta": 33,
+   "id_producto": 9,
+   "cantidad": 3,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 70,
+   "id_venta": 33,
+   "id_producto": 16,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 71,
+   "id_venta": 34,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 72,
+   "id_venta": 35,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 73,
+   "id_venta": 35,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 74,
+   "id_venta": 36,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 75,
+   "id_venta": 37,
+   "id_producto": 4,
+   "cantidad": 2,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 76,
+   "id_venta": 37,
+   "id_producto": 25,
+   "cantidad": 2,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 77,
+   "id_venta": 37,
+   "id_producto": 30,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 78,
+   "id_venta": 38,
+   "id_producto": 16,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 79,
+   "id_venta": 38,
+   "id_producto": 6,
+   "cantidad": 2,
+   "precio_unitario": 9200
+  },
+  {
+   "id_detalle": 80,
+   "id_venta": 38,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 81,
+   "id_venta": 39,
+   "id_producto": 9,
+   "cantidad": 3,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 82,
+   "id_venta": 39,
+   "id_producto": 24,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 83,
+   "id_venta": 40,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 84,
+   "id_venta": 40,
+   "id_producto": 4,
+   "cantidad": 2,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 85,
+   "id_venta": 41,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 86,
+   "id_venta": 41,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 87,
+   "id_venta": 41,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 88,
+   "id_venta": 42,
+   "id_producto": 15,
+   "cantidad": 2,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 89,
+   "id_venta": 42,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 90,
+   "id_venta": 43,
+   "id_producto": 31,
+   "cantidad": 1,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 91,
+   "id_venta": 43,
+   "id_producto": 12,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 92,
+   "id_venta": 44,
+   "id_producto": 12,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 93,
+   "id_venta": 44,
+   "id_producto": 5,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 94,
+   "id_venta": 45,
+   "id_producto": 9,
+   "cantidad": 2,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 95,
+   "id_venta": 46,
+   "id_producto": 27,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 96,
+   "id_venta": 47,
+   "id_producto": 28,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 97,
+   "id_venta": 47,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 98,
+   "id_venta": 47,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 99,
+   "id_venta": 48,
+   "id_producto": 27,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 100,
+   "id_venta": 49,
+   "id_producto": 9,
+   "cantidad": 2,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 101,
+   "id_venta": 49,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 102,
+   "id_venta": 49,
+   "id_producto": 25,
+   "cantidad": 3,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 103,
+   "id_venta": 50,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 104,
+   "id_venta": 50,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 105,
+   "id_venta": 51,
+   "id_producto": 19,
+   "cantidad": 2,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 106,
+   "id_venta": 52,
+   "id_producto": 23,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 107,
+   "id_venta": 53,
+   "id_producto": 14,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 108,
+   "id_venta": 53,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 109,
+   "id_venta": 54,
+   "id_producto": 5,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 110,
+   "id_venta": 55,
+   "id_producto": 22,
+   "cantidad": 1,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 111,
+   "id_venta": 56,
+   "id_producto": 7,
+   "cantidad": 1,
+   "precio_unitario": 8000
+  },
+  {
+   "id_detalle": 112,
+   "id_venta": 56,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 113,
+   "id_venta": 57,
+   "id_producto": 4,
+   "cantidad": 3,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 114,
+   "id_venta": 57,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 115,
+   "id_venta": 58,
+   "id_producto": 21,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 116,
+   "id_venta": 58,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 117,
+   "id_venta": 58,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 118,
+   "id_venta": 59,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 119,
+   "id_venta": 59,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 120,
+   "id_venta": 59,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 121,
+   "id_venta": 60,
+   "id_producto": 12,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 122,
+   "id_venta": 61,
+   "id_producto": 5,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 123,
+   "id_venta": 62,
+   "id_producto": 2,
+   "cantidad": 3,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 124,
+   "id_venta": 62,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 125,
+   "id_venta": 63,
+   "id_producto": 21,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 126,
+   "id_venta": 64,
+   "id_producto": 16,
+   "cantidad": 3,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 127,
+   "id_venta": 64,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 128,
+   "id_venta": 65,
+   "id_producto": 19,
+   "cantidad": 2,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 129,
+   "id_venta": 65,
+   "id_producto": 12,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 130,
+   "id_venta": 65,
+   "id_producto": 13,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 131,
+   "id_venta": 66,
+   "id_producto": 21,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 132,
+   "id_venta": 66,
+   "id_producto": 22,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 133,
+   "id_venta": 67,
+   "id_producto": 14,
+   "cantidad": 3,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 134,
+   "id_venta": 67,
+   "id_producto": 5,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 135,
+   "id_venta": 68,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 136,
+   "id_venta": 68,
+   "id_producto": 5,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 137,
+   "id_venta": 68,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 138,
+   "id_venta": 69,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 139,
+   "id_venta": 69,
+   "id_producto": 15,
+   "cantidad": 2,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 140,
+   "id_venta": 70,
+   "id_producto": 4,
+   "cantidad": 3,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 141,
+   "id_venta": 70,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 142,
+   "id_venta": 71,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 143,
+   "id_venta": 71,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 144,
+   "id_venta": 71,
+   "id_producto": 9,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 145,
+   "id_venta": 72,
+   "id_producto": 31,
+   "cantidad": 1,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 146,
+   "id_venta": 72,
+   "id_producto": 26,
+   "cantidad": 2,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 147,
+   "id_venta": 73,
+   "id_producto": 6,
+   "cantidad": 3,
+   "precio_unitario": 9200
+  },
+  {
+   "id_detalle": 148,
+   "id_venta": 73,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 149,
+   "id_venta": 74,
+   "id_producto": 9,
+   "cantidad": 3,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 150,
+   "id_venta": 75,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 151,
+   "id_venta": 76,
+   "id_producto": 15,
+   "cantidad": 2,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 152,
+   "id_venta": 76,
+   "id_producto": 2,
+   "cantidad": 3,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 153,
+   "id_venta": 77,
+   "id_producto": 31,
+   "cantidad": 2,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 154,
+   "id_venta": 77,
+   "id_producto": 5,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 155,
+   "id_venta": 78,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 156,
+   "id_venta": 78,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 157,
+   "id_venta": 79,
+   "id_producto": 7,
+   "cantidad": 1,
+   "precio_unitario": 8000
+  },
+  {
+   "id_detalle": 158,
+   "id_venta": 79,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 159,
+   "id_venta": 79,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 160,
+   "id_venta": 80,
+   "id_producto": 1,
+   "cantidad": 3,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 161,
+   "id_venta": 81,
+   "id_producto": 6,
+   "cantidad": 2,
+   "precio_unitario": 9200
+  },
+  {
+   "id_detalle": 162,
+   "id_venta": 81,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 163,
+   "id_venta": 82,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 164,
+   "id_venta": 82,
+   "id_producto": 2,
+   "cantidad": 2,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 165,
+   "id_venta": 82,
+   "id_producto": 30,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 166,
+   "id_venta": 83,
+   "id_producto": 4,
+   "cantidad": 2,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 167,
+   "id_venta": 83,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 168,
+   "id_venta": 84,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 169,
+   "id_venta": 85,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 170,
+   "id_venta": 86,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 171,
+   "id_venta": 86,
+   "id_producto": 2,
+   "cantidad": 2,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 172,
+   "id_venta": 87,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 173,
+   "id_venta": 88,
+   "id_producto": 12,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 174,
+   "id_venta": 88,
+   "id_producto": 4,
+   "cantidad": 2,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 175,
+   "id_venta": 88,
+   "id_producto": 22,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 176,
+   "id_venta": 89,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 177,
+   "id_venta": 89,
+   "id_producto": 9,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 178,
+   "id_venta": 90,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 179,
+   "id_venta": 90,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 180,
+   "id_venta": 91,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 181,
+   "id_venta": 91,
+   "id_producto": 27,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 182,
+   "id_venta": 92,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 183,
+   "id_venta": 93,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 184,
+   "id_venta": 93,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 185,
+   "id_venta": 93,
+   "id_producto": 10,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 186,
+   "id_venta": 94,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 187,
+   "id_venta": 95,
+   "id_producto": 12,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 188,
+   "id_venta": 96,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 189,
+   "id_venta": 96,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 190,
+   "id_venta": 97,
+   "id_producto": 1,
+   "cantidad": 3,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 191,
+   "id_venta": 97,
+   "id_producto": 25,
+   "cantidad": 2,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 192,
+   "id_venta": 97,
+   "id_producto": 15,
+   "cantidad": 2,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 193,
+   "id_venta": 98,
+   "id_producto": 17,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 194,
+   "id_venta": 98,
+   "id_producto": 27,
+   "cantidad": 3,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 195,
+   "id_venta": 99,
+   "id_producto": 9,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 196,
+   "id_venta": 99,
+   "id_producto": 4,
+   "cantidad": 3,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 197,
+   "id_venta": 100,
+   "id_producto": 22,
+   "cantidad": 1,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 198,
+   "id_venta": 100,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 199,
+   "id_venta": 101,
+   "id_producto": 16,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 200,
+   "id_venta": 101,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 201,
+   "id_venta": 102,
+   "id_producto": 1,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 202,
+   "id_venta": 103,
+   "id_producto": 30,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 203,
+   "id_venta": 103,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 204,
+   "id_venta": 104,
+   "id_producto": 24,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 205,
+   "id_venta": 104,
+   "id_producto": 5,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 206,
+   "id_venta": 105,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 207,
+   "id_venta": 105,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 208,
+   "id_venta": 106,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 209,
+   "id_venta": 106,
+   "id_producto": 2,
+   "cantidad": 3,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 210,
+   "id_venta": 107,
+   "id_producto": 11,
+   "cantidad": 1,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 211,
+   "id_venta": 107,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 212,
+   "id_venta": 107,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 213,
+   "id_venta": 108,
+   "id_producto": 6,
+   "cantidad": 2,
+   "precio_unitario": 9200
+  },
+  {
+   "id_detalle": 214,
+   "id_venta": 108,
+   "id_producto": 15,
+   "cantidad": 3,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 215,
+   "id_venta": 109,
+   "id_producto": 15,
+   "cantidad": 2,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 216,
+   "id_venta": 109,
+   "id_producto": 1,
+   "cantidad": 3,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 217,
+   "id_venta": 110,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 218,
+   "id_venta": 110,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 219,
+   "id_venta": 110,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 220,
+   "id_venta": 111,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 221,
+   "id_venta": 111,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 222,
+   "id_venta": 112,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 223,
+   "id_venta": 113,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 224,
+   "id_venta": 113,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 225,
+   "id_venta": 114,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 226,
+   "id_venta": 115,
+   "id_producto": 15,
+   "cantidad": 2,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 227,
+   "id_venta": 115,
+   "id_producto": 12,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 228,
+   "id_venta": 116,
+   "id_producto": 24,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 229,
+   "id_venta": 116,
+   "id_producto": 9,
+   "cantidad": 2,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 230,
+   "id_venta": 117,
+   "id_producto": 1,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 231,
+   "id_venta": 118,
+   "id_producto": 32,
+   "cantidad": 2,
+   "precio_unitario": 13500
+  },
+  {
+   "id_detalle": 232,
+   "id_venta": 119,
+   "id_producto": 12,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 233,
+   "id_venta": 119,
+   "id_producto": 25,
+   "cantidad": 2,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 234,
+   "id_venta": 120,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 235,
+   "id_venta": 121,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 236,
+   "id_venta": 121,
+   "id_producto": 9,
+   "cantidad": 2,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 237,
+   "id_venta": 122,
+   "id_producto": 5,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 238,
+   "id_venta": 122,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 239,
+   "id_venta": 123,
+   "id_producto": 11,
+   "cantidad": 2,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 240,
+   "id_venta": 123,
+   "id_producto": 22,
+   "cantidad": 1,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 241,
+   "id_venta": 123,
+   "id_producto": 32,
+   "cantidad": 2,
+   "precio_unitario": 13500
+  },
+  {
+   "id_detalle": 242,
+   "id_venta": 124,
+   "id_producto": 12,
+   "cantidad": 3,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 243,
+   "id_venta": 124,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 244,
+   "id_venta": 125,
+   "id_producto": 19,
+   "cantidad": 3,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 245,
+   "id_venta": 125,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 246,
+   "id_venta": 126,
+   "id_producto": 11,
+   "cantidad": 3,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 247,
+   "id_venta": 127,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 248,
+   "id_venta": 127,
+   "id_producto": 17,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 249,
+   "id_venta": 128,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 250,
+   "id_venta": 128,
+   "id_producto": 6,
+   "cantidad": 1,
+   "precio_unitario": 9200
+  },
+  {
+   "id_detalle": 251,
+   "id_venta": 129,
+   "id_producto": 11,
+   "cantidad": 1,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 252,
+   "id_venta": 129,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 253,
+   "id_venta": 130,
+   "id_producto": 10,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 254,
+   "id_venta": 130,
+   "id_producto": 13,
+   "cantidad": 3,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 255,
+   "id_venta": 130,
+   "id_producto": 23,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 256,
+   "id_venta": 131,
+   "id_producto": 21,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 257,
+   "id_venta": 132,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 258,
+   "id_venta": 132,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 259,
+   "id_venta": 133,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 260,
+   "id_venta": 133,
+   "id_producto": 10,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 261,
+   "id_venta": 134,
+   "id_producto": 22,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 262,
+   "id_venta": 135,
+   "id_producto": 29,
+   "cantidad": 2,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 263,
+   "id_venta": 135,
+   "id_producto": 22,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 264,
+   "id_venta": 135,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 265,
+   "id_venta": 136,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 266,
+   "id_venta": 136,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 267,
+   "id_venta": 137,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 268,
+   "id_venta": 138,
+   "id_producto": 1,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 269,
+   "id_venta": 139,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 270,
+   "id_venta": 139,
+   "id_producto": 29,
+   "cantidad": 3,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 271,
+   "id_venta": 140,
+   "id_producto": 8,
+   "cantidad": 3,
+   "precio_unitario": 6000
+  },
+  {
+   "id_detalle": 272,
+   "id_venta": 140,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 273,
+   "id_venta": 141,
+   "id_producto": 25,
+   "cantidad": 1,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 274,
+   "id_venta": 141,
+   "id_producto": 21,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 275,
+   "id_venta": 142,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 276,
+   "id_venta": 142,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 277,
+   "id_venta": 143,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 278,
+   "id_venta": 143,
+   "id_producto": 23,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 279,
+   "id_venta": 144,
+   "id_producto": 17,
+   "cantidad": 2,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 280,
+   "id_venta": 144,
+   "id_producto": 9,
+   "cantidad": 3,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 281,
+   "id_venta": 145,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 282,
+   "id_venta": 146,
+   "id_producto": 28,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 283,
+   "id_venta": 146,
+   "id_producto": 4,
+   "cantidad": 2,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 284,
+   "id_venta": 147,
+   "id_producto": 19,
+   "cantidad": 1,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 285,
+   "id_venta": 148,
+   "id_producto": 24,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 286,
+   "id_venta": 148,
+   "id_producto": 16,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 287,
+   "id_venta": 149,
+   "id_producto": 20,
+   "cantidad": 3,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 288,
+   "id_venta": 149,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 289,
+   "id_venta": 149,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 290,
+   "id_venta": 150,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 291,
+   "id_venta": 151,
+   "id_producto": 13,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 292,
+   "id_venta": 151,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 293,
+   "id_venta": 151,
+   "id_producto": 7,
+   "cantidad": 2,
+   "precio_unitario": 8000
+  },
+  {
+   "id_detalle": 294,
+   "id_venta": 152,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 295,
+   "id_venta": 153,
+   "id_producto": 15,
+   "cantidad": 1,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 296,
+   "id_venta": 154,
+   "id_producto": 32,
+   "cantidad": 1,
+   "precio_unitario": 13500
+  },
+  {
+   "id_detalle": 297,
+   "id_venta": 154,
+   "id_producto": 8,
+   "cantidad": 1,
+   "precio_unitario": 6000
+  },
+  {
+   "id_detalle": 298,
+   "id_venta": 154,
+   "id_producto": 22,
+   "cantidad": 1,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 299,
+   "id_venta": 155,
+   "id_producto": 4,
+   "cantidad": 3,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 300,
+   "id_venta": 155,
+   "id_producto": 30,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 301,
+   "id_venta": 156,
+   "id_producto": 12,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 302,
+   "id_venta": 156,
+   "id_producto": 14,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 303,
+   "id_venta": 157,
+   "id_producto": 2,
+   "cantidad": 3,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 304,
+   "id_venta": 157,
+   "id_producto": 1,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 305,
+   "id_venta": 158,
+   "id_producto": 21,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 306,
+   "id_venta": 158,
+   "id_producto": 22,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 307,
+   "id_venta": 159,
+   "id_producto": 10,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 308,
+   "id_venta": 159,
+   "id_producto": 8,
+   "cantidad": 1,
+   "precio_unitario": 6000
+  },
+  {
+   "id_detalle": 309,
+   "id_venta": 160,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 310,
+   "id_venta": 160,
+   "id_producto": 9,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 311,
+   "id_venta": 161,
+   "id_producto": 30,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 312,
+   "id_venta": 161,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 313,
+   "id_venta": 162,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 314,
+   "id_venta": 162,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 315,
+   "id_venta": 163,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 316,
+   "id_venta": 163,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 317,
+   "id_venta": 164,
+   "id_producto": 7,
+   "cantidad": 2,
+   "precio_unitario": 8000
+  },
+  {
+   "id_detalle": 318,
+   "id_venta": 164,
+   "id_producto": 17,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 319,
+   "id_venta": 164,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 320,
+   "id_venta": 165,
+   "id_producto": 29,
+   "cantidad": 3,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 321,
+   "id_venta": 166,
+   "id_producto": 18,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 322,
+   "id_venta": 166,
+   "id_producto": 31,
+   "cantidad": 1,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 323,
+   "id_venta": 167,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 324,
+   "id_venta": 168,
+   "id_producto": 16,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 325,
+   "id_venta": 168,
+   "id_producto": 7,
+   "cantidad": 3,
+   "precio_unitario": 8000
+  },
+  {
+   "id_detalle": 326,
+   "id_venta": 168,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 327,
+   "id_venta": 169,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 328,
+   "id_venta": 169,
+   "id_producto": 25,
+   "cantidad": 2,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 329,
+   "id_venta": 169,
+   "id_producto": 27,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 330,
+   "id_venta": 170,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 331,
+   "id_venta": 170,
+   "id_producto": 2,
+   "cantidad": 1,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 332,
+   "id_venta": 171,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 333,
+   "id_venta": 171,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 334,
+   "id_venta": 172,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 335,
+   "id_venta": 173,
+   "id_producto": 1,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 336,
+   "id_venta": 174,
+   "id_producto": 22,
+   "cantidad": 1,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 337,
+   "id_venta": 175,
+   "id_producto": 1,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 338,
+   "id_venta": 175,
+   "id_producto": 29,
+   "cantidad": 3,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 339,
+   "id_venta": 176,
+   "id_producto": 22,
+   "cantidad": 3,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 340,
+   "id_venta": 176,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 341,
+   "id_venta": 177,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 342,
+   "id_venta": 177,
+   "id_producto": 12,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 343,
+   "id_venta": 178,
+   "id_producto": 30,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 344,
+   "id_venta": 178,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 345,
+   "id_venta": 179,
+   "id_producto": 32,
+   "cantidad": 2,
+   "precio_unitario": 13500
+  },
+  {
+   "id_detalle": 346,
+   "id_venta": 179,
+   "id_producto": 9,
+   "cantidad": 1,
+   "precio_unitario": 8500
+  },
+  {
+   "id_detalle": 347,
+   "id_venta": 180,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 348,
+   "id_venta": 181,
+   "id_producto": 26,
+   "cantidad": 1,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 349,
+   "id_venta": 182,
+   "id_producto": 10,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 350,
+   "id_venta": 182,
+   "id_producto": 29,
+   "cantidad": 1,
+   "precio_unitario": 12000
+  },
+  {
+   "id_detalle": 351,
+   "id_venta": 183,
+   "id_producto": 8,
+   "cantidad": 1,
+   "precio_unitario": 6000
+  },
+  {
+   "id_detalle": 352,
+   "id_venta": 184,
+   "id_producto": 31,
+   "cantidad": 2,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 353,
+   "id_venta": 184,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 354,
+   "id_venta": 185,
+   "id_producto": 20,
+   "cantidad": 1,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 355,
+   "id_venta": 186,
+   "id_producto": 25,
+   "cantidad": 2,
+   "precio_unitario": 16000
+  },
+  {
+   "id_detalle": 356,
+   "id_venta": 187,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 357,
+   "id_venta": 187,
+   "id_producto": 6,
+   "cantidad": 1,
+   "precio_unitario": 9200
+  },
+  {
+   "id_detalle": 358,
+   "id_venta": 187,
+   "id_producto": 5,
+   "cantidad": 2,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 359,
+   "id_venta": 188,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 360,
+   "id_venta": 188,
+   "id_producto": 30,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 361,
+   "id_venta": 188,
+   "id_producto": 27,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 362,
+   "id_venta": 189,
+   "id_producto": 30,
+   "cantidad": 3,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 363,
+   "id_venta": 189,
+   "id_producto": 11,
+   "cantidad": 2,
+   "precio_unitario": 11500
+  },
+  {
+   "id_detalle": 364,
+   "id_venta": 190,
+   "id_producto": 3,
+   "cantidad": 1,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 365,
+   "id_venta": 190,
+   "id_producto": 4,
+   "cantidad": 1,
+   "precio_unitario": 7800
+  },
+  {
+   "id_detalle": 366,
+   "id_venta": 190,
+   "id_producto": 27,
+   "cantidad": 1,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 367,
+   "id_venta": 191,
+   "id_producto": 26,
+   "cantidad": 1,
+   "precio_unitario": 13000
+  },
+  {
+   "id_detalle": 368,
+   "id_venta": 192,
+   "id_producto": 2,
+   "cantidad": 2,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 369,
+   "id_venta": 192,
+   "id_producto": 19,
+   "cantidad": 2,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 370,
+   "id_venta": 193,
+   "id_producto": 18,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 371,
+   "id_venta": 193,
+   "id_producto": 22,
+   "cantidad": 2,
+   "precio_unitario": 3500
+  },
+  {
+   "id_detalle": 372,
+   "id_venta": 194,
+   "id_producto": 20,
+   "cantidad": 2,
+   "precio_unitario": 5500
+  },
+  {
+   "id_detalle": 373,
+   "id_venta": 195,
+   "id_producto": 19,
+   "cantidad": 1,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 374,
+   "id_venta": 195,
+   "id_producto": 30,
+   "cantidad": 1,
+   "precio_unitario": 11000
+  },
+  {
+   "id_detalle": 375,
+   "id_venta": 196,
+   "id_producto": 5,
+   "cantidad": 1,
+   "precio_unitario": 9000
+  },
+  {
+   "id_detalle": 376,
+   "id_venta": 196,
+   "id_producto": 3,
+   "cantidad": 2,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 377,
+   "id_venta": 197,
+   "id_producto": 19,
+   "cantidad": 2,
+   "precio_unitario": 10000
+  },
+  {
+   "id_detalle": 378,
+   "id_venta": 197,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 379,
+   "id_venta": 198,
+   "id_producto": 27,
+   "cantidad": 2,
+   "precio_unitario": 4500
+  },
+  {
+   "id_detalle": 380,
+   "id_venta": 198,
+   "id_producto": 15,
+   "cantidad": 3,
+   "precio_unitario": 7000
+  },
+  {
+   "id_detalle": 381,
+   "id_venta": 199,
+   "id_producto": 2,
+   "cantidad": 2,
+   "precio_unitario": 5000
+  },
+  {
+   "id_detalle": 382,
+   "id_venta": 199,
+   "id_producto": 32,
+   "cantidad": 2,
+   "precio_unitario": 13500
+  },
+  {
+   "id_detalle": 383,
+   "id_venta": 199,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 384,
+   "id_venta": 200,
+   "id_producto": 3,
+   "cantidad": 3,
+   "precio_unitario": 7500
+  },
+  {
+   "id_detalle": 385,
+   "id_venta": 200,
+   "id_producto": 30,
+   "cantidad": 2,
+   "precio_unitario": 11000
+  }
+ ],
+ "resenas": [
+  {
+   "id_resena": 1,
+   "id_venta": 97,
+   "id_producto": 1,
+   "id_cliente": 4,
+   "calificacion": 5,
+   "comentario": "El espresso tiene un cuerpo denso y una crema espesa que dura bastante. Se nota que el grano es fresco porque el aroma llena la mesa apenas lo sirven. Llegó bien caliente, en taza precalentada. La porción es pequeña, como debe ser. El local es silencioso en las mañanas y se puede leer tranquilo. Los meseros conocen bien el origen del café y lo explican con gusto. Vengo casi todos los días antes del trabajo. Para mí es el mejor espresso de la zona.",
+   "fecha": "2026-10-14 19:32"
+  },
+  {
+   "id_resena": 2,
+   "id_venta": 175,
+   "id_producto": 1,
+   "id_cliente": 1,
+   "calificacion": 3,
+   "comentario": "El sabor es intenso y con buen cuerpo, aunque esta vez me pareció demasiado amargo, como si estuviera sobreextraído. La crema se desapareció muy rápido. La atención fue rápida y amable. El precio está bien para la calidad del grano. Las mesas junto a la ventana son las mejores para sentarse un rato. El barista me explicó que estaban cambiando la molienda ese día. Volvería, pero espero que la próxima vez esté mejor calibrado.",
+   "fecha": "2026-11-20 12:07"
+  },
+  {
+   "id_resena": 3,
+   "id_venta": 80,
+   "id_producto": 1,
+   "id_cliente": 13,
+   "calificacion": 2,
+   "comentario": "Pedí un espresso doble y me llegó tibio, casi frío al segundo sorbo. Además la taza tenía restos de café en el borde, lo que se vio descuidado. El sabor estaba bien, con notas de chocolate. Pero un espresso frío pierde toda la gracia. El lugar estaba lleno y la música muy alta. Pagué con tarjeta y el datáfono tampoco funcionaba bien. Le comenté al mesero y no le dio importancia.",
+   "fecha": "2026-10-05 14:59"
+  },
+  {
+   "id_resena": 4,
+   "id_venta": 157,
+   "id_producto": 2,
+   "id_cliente": 18,
+   "calificacion": 4,
+   "comentario": "El americano es limpio y ligero, perfecto para acompañar el desayuno. No tiene amargor fuerte y se siente el aroma del café tostado. La taza es grande y me alcanzó para todo el pan de bono. Me hubiera gustado que viniera un poco más caliente. El wifi funciona bien y hay enchufes cerca de las mesas. Los fines de semana se llena bastante, así que conviene llegar temprano. Igual es una buena opción por el precio.",
+   "fecha": "2026-11-10 19:18"
+  },
+  {
+   "id_resena": 5,
+   "id_venta": 25,
+   "id_producto": 2,
+   "id_cliente": 14,
+   "calificacion": 3,
+   "comentario": "El americano me pareció aguado, le faltaba cuerpo. Creo que le echaron demasiada agua al espresso. Lo bueno es que llegó muy caliente y la atención fue excelente. El lugar es tranquilo para trabajar con el computador. Las sillas son cómodas para pasar varias horas. El baño estaba limpio y bien surtido. Para la próxima pediré un flat white.",
+   "fecha": "2026-09-14 20:57"
+  },
+  {
+   "id_resena": 6,
+   "id_venta": 143,
+   "id_producto": 2,
+   "id_cliente": 19,
+   "calificacion": 5,
+   "comentario": "Tomo americano todos los días y aquí lo hacen muy bien. Es suave, con buen aroma y nada quemado. Me lo sirven rápido aunque haya fila. Lo acompaño con una empanada y es un almuerzo exprés perfecto. El personal ya me conoce y me saluda por mi nombre. Pago con transferencia y es muy rápido. Se lo recomiendo a quien quiera café sin leche y sin complicaciones.",
+   "fecha": "2026-11-01 22:33"
+  },
+  {
+   "id_resena": 7,
+   "id_venta": 41,
+   "id_producto": 3,
+   "id_cliente": 16,
+   "calificacion": 5,
+   "comentario": "El capuchino tenía un sabor muy equilibrado, con notas de cacao y nada amargo. La espuma era cremosa y duraba bastante. Llegó bien caliente a la mesa. La presentación fue muy bonita, con una hoja dibujada en la espuma. El mesero fue amable y rápido. Los precios son justos para la calidad. El ambiente es tranquilo para trabajar. Es mi bebida favorita de la cafetería.",
+   "fecha": "2026-09-22 19:56"
+  },
+  {
+   "id_resena": 8,
+   "id_venta": 190,
+   "id_producto": 3,
+   "id_cliente": 18,
+   "calificacion": 3,
+   "comentario": "El capuchino tenía un sabor equilibrado y la espuma estaba cremosa. Lástima que llegó tibio a la mesa y se enfrió enseguida. Tuve que pedir que lo calentaran otra vez. La presentación fue muy bonita, en taza de cerámica con arte latte. El lugar es acogedor y huele muy bien a café recién molido. Volvería, pero ojalá revisen la temperatura de las bebidas. El mesero fue amable y lo cambió sin problema.",
+   "fecha": "2026-11-25 23:44"
+  },
+  {
+   "id_resena": 9,
+   "id_venta": 59,
+   "id_producto": 3,
+   "id_cliente": 12,
+   "calificacion": 4,
+   "comentario": "Muy buen capuchino, con la cantidad justa de espuma y café. El cacao por encima le da un toque especial. La taza estaba un poco llena y se regó en el plato, pero nada grave. El precio es razonable para el tamaño. La música es suave y el lugar tiene buena luz natural. Los fines de semana hay más espera. Lo pediría otra vez sin duda.",
+   "fecha": "2026-09-29 13:44"
+  },
+  {
+   "id_resena": 10,
+   "id_venta": 200,
+   "id_producto": 3,
+   "id_cliente": 15,
+   "calificacion": 2,
+   "comentario": "El capuchino me supo quemado, con un amargor que tapaba todo. La espuma estaba bien, pero no salvó la bebida. Además tardaron casi veinte minutos en traerlo. El local estaba lleno y se notaba el personal desbordado. Las mesas estaban sucias cuando llegamos y nadie las limpió. Pagamos en efectivo y no tenían cambio. Espero que haya sido un mal día.",
+   "fecha": "2026-11-28 23:50"
+  },
+  {
+   "id_resena": 11,
+   "id_venta": 111,
+   "id_producto": 3,
+   "id_cliente": 16,
+   "calificacion": 5,
+   "comentario": "Vengo por el capuchino y nunca me decepciona. La leche está bien vaporizada, sin burbujas grandes, y el café se siente sin ser fuerte. Siempre llega caliente y con un dibujo distinto en la espuma. Lo acompaño con un croissant de mantequilla. El lugar es luminoso y las plantas lo hacen muy agradable. Los precios han subido un poco, pero sigue valiendo la pena. Se lo recomiendo a cualquiera que quiera un clásico bien hecho.",
+   "fecha": "2026-10-18 12:12"
+  },
+  {
+   "id_resena": 12,
+   "id_venta": 35,
+   "id_producto": 4,
+   "id_cliente": 8,
+   "calificacion": 5,
+   "comentario": "El latte es suave y sedoso, justo lo que busco cuando no quiero un café fuerte. La leche está bien espumada y el arte latte siempre es bonito. Llega caliente, pero no hirviendo. La taza alta es cómoda para tomarlo despacio. La cafetería tiene buena luz y sillones cómodos. El wifi es estable para trabajar. Es perfecto para una tarde de lectura.",
+   "fecha": "2026-09-19 19:02"
+  },
+  {
+   "id_resena": 13,
+   "id_venta": 70,
+   "id_producto": 4,
+   "id_cliente": 18,
+   "calificacion": 3,
+   "comentario": "El latte estaba rico, suave y cremoso. El problema es que llegó tibio y a los cinco minutos ya estaba frío. Para el precio esperaba que lo sirvieran más caliente. La presentación sí fue muy linda, con un corazón en la espuma. El sitio es agradable y los meseros son atentos. Ojalá calienten mejor las tazas antes de servir. Le doy tres estrellas por la temperatura.",
+   "fecha": "2026-09-30 19:37"
+  },
+  {
+   "id_resena": 14,
+   "id_venta": 121,
+   "id_producto": 4,
+   "id_cliente": 17,
+   "calificacion": 4,
+   "comentario": "Me gusta mucho el latte porque no es amargo y la leche se siente fresca. A veces le pido canela y siempre me la ponen sin problema. El servicio es amable. La porción podría ser un poco más grande. El local es pequeño pero muy bien decorado. Casi siempre encuentro mesa en las tardes. Aun así es mi pedido de siempre.",
+   "fecha": "2026-10-23 14:51"
+  },
+  {
+   "id_resena": 15,
+   "id_venta": 187,
+   "id_producto": 4,
+   "id_cliente": 12,
+   "calificacion": 2,
+   "comentario": "El latte sabía más a leche que a café, casi no se sentía el espresso. Además la espuma se cayó rápido y quedó como leche tibia. La taza llegó con el plato mojado. El ambiente del lugar es agradable, pero la bebida no estuvo a la altura. El servicio en caja fue lento porque solo había una persona. Pagué con tarjeta sin problema. No sé si volvería a pedirlo.",
+   "fecha": "2026-11-25 15:59"
+  },
+  {
+   "id_resena": 16,
+   "id_venta": 171,
+   "id_producto": 4,
+   "id_cliente": 5,
+   "calificacion": 5,
+   "comentario": "Pedí un latte con leche deslactosada y quedó igual de cremoso. El sabor es suave, con el café presente pero sin dominar. Llegó caliente y bien presentado, con un cisne dibujado en la espuma. Me sorprendió la paciencia del barista para explicarme las opciones. La cafetería es muy limpia y ordenada. Los precios son razonables para la zona. Lo recomiendo a quienes no toleran bien la lactosa.",
+   "fecha": "2026-11-15 22:13"
+  },
+  {
+   "id_resena": 17,
+   "id_venta": 61,
+   "id_producto": 5,
+   "id_cliente": 2,
+   "calificacion": 5,
+   "comentario": "El latte de caramelo es delicioso, dulce sin llegar a empalagar. El caramelo de la casa se nota artesanal. Llegó caliente y con un hilo de caramelo muy bonito encima. Es mi antojo de los viernes. El local tiene un ambiente tranquilo, ideal para conversar. El personal siempre está de buen humor. Se lo recomiendo a quien quiera algo cremoso y dulce, sin café fuerte.",
+   "fecha": "2026-09-28 01:58"
+  },
+  {
+   "id_resena": 18,
+   "id_venta": 196,
+   "id_producto": 5,
+   "id_cliente": 23,
+   "calificacion": 2,
+   "comentario": "El latte de caramelo estaba demasiado dulce, el caramelo tapaba completamente el café. Me dolió un poco la cabeza después de tomarlo. La presentación era linda, eso sí. Llegó caliente y rápido. La música estaba agradable y el sitio limpio. El precio es un poco alto para algo tan dulce. Creo que deberían poner menos salsa o preguntar cuánto quiere uno.",
+   "fecha": "2026-11-28 14:08"
+  },
+  {
+   "id_resena": 19,
+   "id_venta": 122,
+   "id_producto": 5,
+   "id_cliente": 18,
+   "calificacion": 4,
+   "comentario": "Muy rico el latte de caramelo, suave y cremoso. La primera vez estaba perfecto; la segunda le pusieron menos caramelo y se sintió diferente. El servicio siempre es amable. La taza alta conserva bien el calor. Las mesas de afuera son perfectas cuando hace sol. Me gustaría que tuvieran opción con menos azúcar. En general es una bebida que vuelvo a pedir.",
+   "fecha": "2026-10-27 13:24"
+  },
+  {
+   "id_resena": 20,
+   "id_venta": 54,
+   "id_producto": 5,
+   "id_cliente": 15,
+   "calificacion": 3,
+   "comentario": "El sabor del latte de caramelo me gustó, pero llegó tibio a la mesa. La crema se veía bonita en la foto, aunque se desarmó en un minuto. El precio me parece un poco alto para el tamaño. El lugar es bonito y tranquilo. La atención fue correcta, sin más. Lo pediría de nuevo solo si lo sirven más caliente.",
+   "fecha": "2026-09-25 14:33"
+  },
+  {
+   "id_resena": 21,
+   "id_venta": 73,
+   "id_producto": 6,
+   "id_cliente": 7,
+   "calificacion": 5,
+   "comentario": "El mocaccino es como un postre en taza: chocolate, café y crema batida en equilibrio. No es demasiado dulce y se siente el cacao de verdad. Llegó muy caliente, perfecto para la lluvia de Manizales. La crema batida estaba firme. El sitio es muy acogedor cuando llueve, con mantas en los sillones. El precio es justo para la porción. Es mi recomendación para los amantes del chocolate.",
+   "fecha": "2026-09-30 13:05"
+  },
+  {
+   "id_resena": 22,
+   "id_venta": 108,
+   "id_producto": 6,
+   "id_cliente": 6,
+   "calificacion": 3,
+   "comentario": "Me gustó el sabor del mocaccino, aunque el chocolate estaba un poco grumoso al fondo. La crema batida se derritió rápido y se regó por el borde de la taza. La presentación quedó desordenada. La atención fue buena. El local estaba muy lleno y había ruido. Tuve que esperar un buen rato para pagar. Creo que le falta cuidado al servirlo.",
+   "fecha": "2026-10-17 20:43"
+  },
+  {
+   "id_resena": 23,
+   "id_venta": 81,
+   "id_producto": 6,
+   "id_cliente": 19,
+   "calificacion": 4,
+   "comentario": "Rico y reconfortante el mocaccino. Tiene más chocolate que café, lo cual me gusta. Llegó caliente y en una taza grande. La porción es generosa para el precio. La atención fue cálida y rápida. El ambiente es familiar y tranquilo. Le quitaría un poco de azúcar, pero en general muy bien.",
+   "fecha": "2026-10-05 18:35"
+  },
+  {
+   "id_resena": 24,
+   "id_venta": 56,
+   "id_producto": 7,
+   "id_cliente": 12,
+   "calificacion": 5,
+   "comentario": "El flat white está muy bien hecho, con doble espresso y leche microespumada aterciopelada. Se siente el café sin que sea agresivo. La temperatura fue perfecta para tomarlo de una vez. El corazón en la espuma estaba bien definido. El barista sabe lo que hace y se nota en cada taza. El lugar tiene una decoración sencilla y elegante. Para mí es la mejor bebida de la carta.",
+   "fecha": "2026-09-26 20:40"
+  },
+  {
+   "id_resena": 25,
+   "id_venta": 79,
+   "id_producto": 7,
+   "id_cliente": 9,
+   "calificacion": 4,
+   "comentario": "Buen flat white, con más cuerpo que el latte. A veces lo hacen un poco amargo, pero hoy estaba equilibrado. La taza mediana es del tamaño justo. Me atendieron rápido aunque había mucha gente. Hay buen espacio entre las mesas, así que no se siente apretado. Pagar con transferencia es muy fácil. Lo recomiendo a quien quiera sentir el café con algo de leche.",
+   "fecha": "2026-10-03 10:00"
+  },
+  {
+   "id_resena": 26,
+   "id_venta": 164,
+   "id_producto": 7,
+   "id_cliente": 22,
+   "calificacion": 3,
+   "comentario": "El flat white tenía buen sabor, pero la leche estaba muy espumosa, más parecida a un capuchino. Llegó caliente y rápido. La presentación fue sencilla, sin dibujo. Por el precio esperaba algo más cuidado. El local es bonito, pero el servicio fue algo frío. Pagué con tarjeta y tardaron en traer el datáfono. Está bien, pero no es el mejor que he probado.",
+   "fecha": "2026-11-13 20:59"
+  },
+  {
+   "id_resena": 27,
+   "id_venta": 140,
+   "id_producto": 8,
+   "id_cliente": 20,
+   "calificacion": 5,
+   "comentario": "El café de olla me recordó la finca de mis abuelos. Tiene la canela justa y el dulce de la panela, nada exagerado. Lo sirven en pocillo de barro y se mantiene caliente mucho tiempo. Es barato y rendidor. El ambiente tiene un toque campesino muy bonito, con fotos de fincas cafeteras. La atención es muy cálida. Se lo recomiendo a quien quiera algo tradicional y sencillo.",
+   "fecha": "2026-11-02 18:43"
+  },
+  {
+   "id_resena": 28,
+   "id_venta": 17,
+   "id_producto": 8,
+   "id_cliente": 12,
+   "calificacion": 3,
+   "comentario": "El café de olla estaba demasiado dulce para mi gusto y casi no sentí la canela. El pocillo de barro es muy bonito y conserva bien el calor. La atención fue amable y rápida. Le pediría al barista que le pregunten a uno cuánto azúcar quiere. El lugar es tranquilo y limpio. El precio es bajo, así que vale la pena probarlo. Lo volvería a probar con menos dulce.",
+   "fecha": "2026-09-08 23:45"
+  },
+  {
+   "id_resena": 29,
+   "id_venta": 99,
+   "id_producto": 9,
+   "id_cliente": 14,
+   "calificacion": 5,
+   "comentario": "El cold brew es suave y nada ácido, con notas a chocolate. Lo sirven con bastante hielo y el vaso de vidrio se ve muy elegante. Es perfecto para las tardes calurosas. Me gusta que no necesita azúcar. El sitio tiene terraza con sombra, ideal para el calor. Los meseros son muy atentos. Es mi bebida fría preferida.",
+   "fecha": "2026-10-11 19:57"
+  },
+  {
+   "id_resena": 30,
+   "id_venta": 33,
+   "id_producto": 9,
+   "id_cliente": 20,
+   "calificacion": 4,
+   "comentario": "Buen cold brew, refrescante y con sabor limpio. El hielo se derritió rápido y la bebida se aguó un poco al final. La atención fue amable. El precio es justo para un café de especialidad. El lugar es agradable para trabajar en la tarde. El wifi a veces se cae. Lo recomiendo, pero tómenlo rápido.",
+   "fecha": "2026-09-16 15:02"
+  },
+  {
+   "id_resena": 31,
+   "id_venta": 39,
+   "id_producto": 9,
+   "id_cliente": 19,
+   "calificacion": 2,
+   "comentario": "El cold brew me llegó con muy poco café y mucho hielo, se sentía aguado desde el principio. El vaso estaba sucio por fuera. El sabor era plano, sin las notas que describen en el menú. Me pareció caro para lo que recibí. La atención en caja fue lenta y desatenta. El baño estaba sin papel. No lo volvería a pedir.",
+   "fecha": "2026-09-18 15:26"
+  },
+  {
+   "id_resena": 32,
+   "id_venta": 13,
+   "id_producto": 10,
+   "id_cliente": 18,
+   "calificacion": 5,
+   "comentario": "El frappé de café es una delicia en los días de calor. Tiene textura granizada, la crema batida es abundante y el café se siente sin ser amargo. El vaso es grande y me dura toda la tarde de estudio. La atención en caja fue rápida. Hay muchas mesas para estudiar en grupo. Los precios de las bebidas frías son altos, pero valen la pena. Se lo recomiendo a cualquiera que quiera algo frío y dulce.",
+   "fecha": "2026-09-08 00:45"
+  },
+  {
+   "id_resena": 33,
+   "id_venta": 94,
+   "id_producto": 10,
+   "id_cliente": 9,
+   "calificacion": 3,
+   "comentario": "El frappé estaba rico, pero llegó medio derretido, más líquido que granizado. La crema batida se había bajado y el vaso estaba todo chorreado por fuera. El sabor a café sí estaba bien. Tuve que esperar casi quince minutos. El local estaba lleno de estudiantes y había mucho ruido. El precio es alto para lo que recibí ese día. Creo que lo dejaron en la barra mucho tiempo.",
+   "fecha": "2026-10-13 15:40"
+  },
+  {
+   "id_resena": 34,
+   "id_venta": 152,
+   "id_producto": 10,
+   "id_cliente": 21,
+   "calificacion": 4,
+   "comentario": "Muy buen frappé, cremoso y frío. Me gustaría que tuviera un poco más de café porque el sabor es más a leche dulce. El pitillo de papel se deshace rápido. Igual es de las mejores bebidas frías de la cafetería. El ambiente es juvenil y animado. Hay enchufes en casi todas las mesas. El precio es alto, pero la porción es grande.",
+   "fecha": "2026-11-08 03:47"
+  },
+  {
+   "id_resena": 35,
+   "id_venta": 71,
+   "id_producto": 10,
+   "id_cliente": 2,
+   "calificacion": 5,
+   "comentario": "Pido el frappé de café cada vez que vengo con mis amigas. Es espeso, bien frío y con la cantidad justa de dulce. La presentación con crema y un poco de cacao encima es muy bonita para las fotos. El personal siempre es amable. El lugar es perfecto para encontrarse con amigos. Siempre nos dan buena mesa aunque estemos muchos. Totalmente recomendado.",
+   "fecha": "2026-10-01 21:32"
+  },
+  {
+   "id_resena": 36,
+   "id_venta": 107,
+   "id_producto": 11,
+   "id_cliente": 12,
+   "calificacion": 4,
+   "comentario": "El frappé de caramelo es dulce y cremoso, como un postre. No sabe mucho a café, pero eso no me molesta. La crema y el caramelo encima lo hacen ver muy provocativo. Llegó bien frío. El local tiene música agradable y buena decoración. El precio es razonable para el tamaño. Es perfecto para un antojo de la tarde.",
+   "fecha": "2026-10-19 17:40"
+  },
+  {
+   "id_resena": 37,
+   "id_venta": 4,
+   "id_producto": 11,
+   "id_cliente": 16,
+   "calificacion": 2,
+   "comentario": "El frappé de caramelo era puro azúcar, no pude terminarlo. Además estaba aguado en el fondo y el hielo no estaba bien triturado. La presentación sí era bonita. El precio me pareció excesivo. El servicio fue amable, pero la bebida no me gustó. Tal vez pruebe otra opción la próxima vez. Prefiero el frappé de café.",
+   "fecha": "2026-09-03 15:52"
+  },
+  {
+   "id_resena": 38,
+   "id_venta": 26,
+   "id_producto": 11,
+   "id_cliente": 23,
+   "calificacion": 5,
+   "comentario": "Me encanta el frappé de caramelo, lo pido siempre que hace calor. El caramelo de la casa tiene un sabor tostado delicioso. La textura es espesa y bien fría. Lo sirven rápido y con una sonrisa. El sitio es fresco y bien ventilado. Siempre hay mesa en las tardes entre semana. Lo recomiendo a quienes prefieren lo dulce al café fuerte.",
+   "fecha": "2026-09-14 09:34"
+  },
+  {
+   "id_resena": 39,
+   "id_venta": 44,
+   "id_producto": 12,
+   "id_cliente": 3,
+   "calificacion": 4,
+   "comentario": "El latte helado es suave y refrescante. Se siente el café sin que sea amargo. Lo pedí sin azúcar y quedó perfecto. El vaso de vidrio se ve muy bien. La terraza es muy agradable cuando hace sol. Pagar es rápido con cualquier medio. Le pondría un poco menos de hielo.",
+   "fecha": "2026-09-20 21:24"
+  },
+  {
+   "id_resena": 40,
+   "id_venta": 88,
+   "id_producto": 12,
+   "id_cliente": 10,
+   "calificacion": 3,
+   "comentario": "El latte helado estaba bien de sabor, pero tenía demasiado hielo y poca bebida. En diez minutos se aguó por completo. La atención fue buena y rápida. Para el precio esperaba más cantidad. El local es bonito y limpio. El personal estuvo pendiente de nuestra mesa. Lo pediría otra vez con poco hielo.",
+   "fecha": "2026-10-11 22:18"
+  },
+  {
+   "id_resena": 41,
+   "id_venta": 156,
+   "id_producto": 12,
+   "id_cliente": 12,
+   "calificacion": 5,
+   "comentario": "Excelente latte helado, cremoso y con el café bien presente. Me gusta que usen leche fría de buena calidad. Lo sirven con hielo grande que no se derrite tan rápido. Es mi bebida para las tardes de trabajo. Los sillones son muy cómodos para pasar la tarde. El wifi funciona perfecto. Lo recomiendo a quienes quieren café frío y suave.",
+   "fecha": "2026-11-08 10:46"
+  },
+  {
+   "id_resena": 42,
+   "id_venta": 21,
+   "id_producto": 13,
+   "id_cliente": 12,
+   "calificacion": 5,
+   "comentario": "La limonada de coco es deliciosa, cremosa y muy refrescante. Tiene el punto justo entre lo ácido del limón y lo dulce del coco. La sirven muy fría y con una rodaja de limón en el borde. Es perfecta para quien no toma café. El local es fresco y luminoso, con muchas plantas. Los meseros son muy amables con los niños. Siempre la recomiendo a mis amigos.",
+   "fecha": "2026-09-09 18:19"
+  },
+  {
+   "id_resena": 43,
+   "id_venta": 31,
+   "id_producto": 13,
+   "id_cliente": 16,
+   "calificacion": 3,
+   "comentario": "La limonada de coco tenía buen sabor, pero estaba demasiado dulce. Se notaba más el azúcar que el coco. Llegó fría y bien presentada. La atención fue amable. El lugar es agradable y el servicio correcto. Los precios están en el promedio de la zona. Le pediría menos azúcar la próxima vez.",
+   "fecha": "2026-09-17 20:04"
+  },
+  {
+   "id_resena": 44,
+   "id_venta": 151,
+   "id_producto": 13,
+   "id_cliente": 18,
+   "calificacion": 4,
+   "comentario": "Muy rica la limonada de coco, espesa y bien fría. Me gustaría que el vaso fuera un poco más grande por el precio. La presentación es bonita y fresca. El servicio fue rápido. La terraza es el mejor lugar para tomarla. Hay buena música y ambiente tranquilo. Es una de las mejores bebidas sin café que tienen.",
+   "fecha": "2026-11-08 15:53"
+  },
+  {
+   "id_resena": 45,
+   "id_venta": 67,
+   "id_producto": 14,
+   "id_cliente": 22,
+   "calificacion": 5,
+   "comentario": "Mis hijos aman la malteada de vainilla. Es espesa, cremosa y viene con bastante crema batida. La copa de vidrio la hace ver como de película. Es dulce, pero no demasiado. El sitio es muy amigable con los niños y tienen sillas altas. El personal es paciente con las familias. Siempre la pedimos para compartir los domingos.",
+   "fecha": "2026-10-02 16:20"
+  },
+  {
+   "id_resena": 46,
+   "id_venta": 53,
+   "id_producto": 14,
+   "id_cliente": 11,
+   "calificacion": 3,
+   "comentario": "La malteada estaba rica, pero muy líquida, parecía leche con helado derretido. El pitillo grueso ayudó, eso sí. La presentación fue bonita. Tardaron un poco en servirla. El local estaba lleno y algo desordenado. Los precios de las malteadas son altos. Esperaba más espesor por el precio.",
+   "fecha": "2026-09-26 14:51"
+  },
+  {
+   "id_resena": 47,
+   "id_venta": 128,
+   "id_producto": 15,
+   "id_cliente": 5,
+   "calificacion": 5,
+   "comentario": "El chocolate caliente es espeso, espumoso y con sabor a chocolate de verdad. Llega muy caliente, ideal para las tardes frías. La taza grande rinde bastante. Lo acompaño con pan de bono y es la combinación perfecta. El sitio es muy cálido cuando llueve. Los precios son razonables. Se lo recomiendo a quien no toma café.",
+   "fecha": "2026-10-30 02:36"
+  },
+  {
+   "id_resena": 48,
+   "id_venta": 42,
+   "id_producto": 15,
+   "id_cliente": 9,
+   "calificacion": 4,
+   "comentario": "Muy buen chocolate caliente, cremoso y no tan dulce. Me hubiera gustado un poco más de espuma. La atención fue amable y rápida. El precio es justo para el tamaño. La cafetería es limpia y ordenada. Se puede pagar con cualquier medio. Lo vuelvo a pedir seguro.",
+   "fecha": "2026-09-21 20:40"
+  },
+  {
+   "id_resena": 49,
+   "id_venta": 136,
+   "id_producto": 15,
+   "id_cliente": 19,
+   "calificacion": 2,
+   "comentario": "El chocolate llegó tibio y aguado, más parecido a leche con color que a chocolate. Además la taza estaba desportillada en el borde. Le dije al mesero y lo cambiaron, pero el segundo tampoco estaba caliente. El lugar es bonito, pero esta vez quedé decepcionada. La mesa estaba pegajosa y nadie vino a limpiarla. El ruido de la cocina se escuchaba mucho. Espero que mejoren.",
+   "fecha": "2026-11-01 21:25"
+  },
+  {
+   "id_resena": 50,
+   "id_venta": 109,
+   "id_producto": 15,
+   "id_cliente": 14,
+   "calificacion": 5,
+   "comentario": "Vengo con mi hija por el chocolate caliente y siempre está perfecto. Espeso, caliente y con una espuma muy rica. Nos atienden con mucha paciencia. El ambiente es acogedor para una tarde de lluvia. Hay un rincón con libros para niños que a mi hija le encanta. El servicio siempre es amable. Totalmente recomendado para familias.",
+   "fecha": "2026-10-18 20:21"
+  },
+  {
+   "id_resena": 51,
+   "id_venta": 168,
+   "id_producto": 16,
+   "id_cliente": 11,
+   "calificacion": 5,
+   "comentario": "El chocolate con queso es como el de mi casa. El queso campesino se derrite perfecto dentro de la taza. El chocolate está espeso y caliente. Lo sirven con el plato de queso aparte, muy bien presentado. El lugar tiene un ambiente tradicional muy agradable. La atención es cercana y cálida. Es una tradición que me alegra encontrar aquí.",
+   "fecha": "2026-11-16 23:39"
+  },
+  {
+   "id_resena": 52,
+   "id_venta": 64,
+   "id_producto": 16,
+   "id_cliente": 1,
+   "calificacion": 3,
+   "comentario": "El chocolate estaba bien, pero el queso venía en cubos muy pequeños y era muy salado. El chocolate llegó caliente, eso sí. La porción de queso me pareció poca para el precio. La atención fue cordial. El local es tranquilo y limpio. Tardaron un poco en atendernos. Lo pediría otra vez si mejoran el queso.",
+   "fecha": "2026-09-27 21:29"
+  },
+  {
+   "id_resena": 53,
+   "id_venta": 101,
+   "id_producto": 16,
+   "id_cliente": 5,
+   "calificacion": 4,
+   "comentario": "Muy rico el chocolate con queso, espeso y bien caliente. Me gusta que el queso sea fresco. La taza es grande y el plato bien servido. El precio es un poco alto comparado con otros sitios. El sitio es acogedor y tiene buena música. Siempre hay mesa disponible en la tarde. Aun así lo recomiendo para una tarde fría.",
+   "fecha": "2026-10-16 13:29"
+  },
+  {
+   "id_resena": 54,
+   "id_venta": 11,
+   "id_producto": 17,
+   "id_cliente": 4,
+   "calificacion": 5,
+   "comentario": "El chai latte es aromático, con la canela y el jengibre bien equilibrados. No es tan dulce como en otras cafeterías. Llegó caliente y con canela espolvoreada encima. Es mi alternativa cuando quiero algo sin café. El ambiente es tranquilo y perfecto para leer. Los meseros conocen bien las especias que usan. Lo recomiendo a los que buscan sabores especiados.",
+   "fecha": "2026-09-06 17:26"
+  },
+  {
+   "id_resena": 55,
+   "id_venta": 98,
+   "id_producto": 17,
+   "id_cliente": 12,
+   "calificacion": 3,
+   "comentario": "El chai latte estaba demasiado especiado, el jengibre picaba mucho. La leche estaba bien espumada. Llegó caliente y rápido. La presentación fue sencilla. El lugar es agradable y limpio. El precio es razonable. Me gustaría un sabor más suave.",
+   "fecha": "2026-10-14 19:30"
+  },
+  {
+   "id_resena": 56,
+   "id_venta": 144,
+   "id_producto": 17,
+   "id_cliente": 1,
+   "calificacion": 4,
+   "comentario": "Buen chai latte, cremoso y con las especias presentes. Lo pedí con leche de almendras y quedó igual de bueno. El precio es razonable. Tardaron un poco porque había mucha gente. El local es bonito y tiene buena luz. Pagar con transferencia es muy rápido. Volveré a pedirlo.",
+   "fecha": "2026-11-05 00:23"
+  },
+  {
+   "id_resena": 57,
+   "id_venta": 166,
+   "id_producto": 18,
+   "id_cliente": 7,
+   "calificacion": 5,
+   "comentario": "La aromática de frutos rojos es preciosa, el color en la tetera de vidrio se ve espectacular. Es ligera, frutal y perfecta para la noche. No tiene cafeína, así que puedo dormir tranquila. El precio es muy bueno. El lugar es tranquilo en las noches y tiene luz cálida. Los meseros son muy amables. Se la recomiendo a quienes quieren algo delicado.",
+   "fecha": "2026-11-16 15:52"
+  },
+  {
+   "id_resena": 58,
+   "id_venta": 193,
+   "id_producto": 18,
+   "id_cliente": 11,
+   "calificacion": 3,
+   "comentario": "La aromática tenía poco sabor, más agua caliente que fruta. La tetera es muy bonita y la sirvieron caliente. La atención fue amable. Creo que le falta más fruta. El ambiente es agradable para conversar. Tal vez pruebe el chai la próxima vez. Para el precio está bien, pero no me encantó.",
+   "fecha": "2026-11-27 14:23"
+  },
+  {
+   "id_resena": 59,
+   "id_venta": 65,
+   "id_producto": 19,
+   "id_cliente": 20,
+   "calificacion": 4,
+   "comentario": "El matcha latte tiene buen sabor, herbal y no tan amargo. El color verde es intenso, se ve de buena calidad. Llegó caliente y bien espumado. El precio es alto, pero el matcha es caro. El local es moderno y tiene buena música. Los meseros saben explicar las bebidas. Lo recomiendo a quienes buscan algo saludable.",
+   "fecha": "2026-10-01 10:29"
+  },
+  {
+   "id_resena": 60,
+   "id_venta": 197,
+   "id_producto": 19,
+   "id_cliente": 18,
+   "calificacion": 2,
+   "comentario": "El matcha latte estaba grumoso, se notaba que no batieron bien el polvo. El sabor era muy amargo. Además llegó tibio. La presentación en la taza verde era bonita, pero la bebida no. El servicio fue lento y el lugar estaba lleno. Pagué con tarjeta sin problema. No lo volvería a pedir.",
+   "fecha": "2026-11-27 15:23"
+  },
+  {
+   "id_resena": 61,
+   "id_venta": 195,
+   "id_producto": 19,
+   "id_cliente": 5,
+   "calificacion": 5,
+   "comentario": "Por fin una cafetería en Manizales con buen matcha. Es cremoso, bien batido y con el sabor justo. Lo pido sin azúcar y queda perfecto. La atención es muy amable. El sitio es tranquilo y luminoso. La última vez me dijeron que estaba agotado y me tocó pedir otra cosa. Ojalá nunca se les acabe el matcha.",
+   "fecha": "2026-11-26 22:03"
+  },
+  {
+   "id_resena": 62,
+   "id_venta": 133,
+   "id_producto": 20,
+   "id_cliente": 5,
+   "calificacion": 5,
+   "comentario": "El croissant de mantequilla es crujiente por fuera y suave por dentro, con capas bien marcadas. Se nota que lo hornean en la mañana. Lo sirvieron tibio. Con un capuchino es el desayuno perfecto. Las mañanas en la cafetería son muy tranquilas. Los precios del desayuno son razonables. Es el mejor croissant que he probado en la ciudad.",
+   "fecha": "2026-10-29 14:11"
+  },
+  {
+   "id_resena": 63,
+   "id_venta": 149,
+   "id_producto": 20,
+   "id_cliente": 8,
+   "calificacion": 3,
+   "comentario": "El croissant estaba rico de sabor, pero llegó frío y un poco duro, como del día anterior. Pedí que lo calentaran y mejoró. La atención fue amable. Por el precio esperaba que estuviera más fresco. El sitio es agradable y limpio. Pagué con transferencia y fue rápido. Lo volveré a probar en la mañana.",
+   "fecha": "2026-11-08 13:56"
+  },
+  {
+   "id_resena": 64,
+   "id_venta": 27,
+   "id_producto": 20,
+   "id_cliente": 2,
+   "calificacion": 4,
+   "comentario": "Buen croissant, con mucho sabor a mantequilla. Deja muchas migas, pero así son los buenos croissants. El tamaño es generoso. Lo sirven en un plato bonito. El local tiene buena luz para desayunar. La atención es amable. Lo recomiendo con un latte.",
+   "fecha": "2026-09-14 14:37"
+  },
+  {
+   "id_resena": 65,
+   "id_venta": 194,
+   "id_producto": 20,
+   "id_cliente": 14,
+   "calificacion": 2,
+   "comentario": "El croissant estaba grasoso y aplastado, nada hojaldrado. Parecía pan común. Además tardaron mucho en traerlo aunque era lo único que pedí. La bebida sí estaba buena. El lugar estaba lleno y la atención fue desordenada. Pagar también tomó mucho tiempo. No volvería a pedir el croissant.",
+   "fecha": "2026-11-25 19:12"
+  },
+  {
+   "id_resena": 66,
+   "id_venta": 158,
+   "id_producto": 21,
+   "id_cliente": 6,
+   "calificacion": 5,
+   "comentario": "El croissant de chocolate es una delicia, el chocolate se derrite en el centro. Lo sirven tibio y con azúcar glas. Es crujiente y nada grasoso. Con un americano es perfecto. La cafetería es tranquila en las mañanas. El personal es atento y rápido. Lo recomiendo para un desayuno dulce.",
+   "fecha": "2026-11-11 21:46"
+  },
+  {
+   "id_resena": 67,
+   "id_venta": 66,
+   "id_producto": 21,
+   "id_cliente": 3,
+   "calificacion": 3,
+   "comentario": "El croissant de chocolate tenía muy poco chocolate, apenas una barrita en una punta. La masa estaba buena y crujiente. Llegó tibio, como debe ser. El precio me pareció alto para lo que trae. El sitio es bonito y limpio. La atención fue amable. Lo pediría solo si le ponen más relleno.",
+   "fecha": "2026-09-29 20:12"
+  },
+  {
+   "id_resena": 68,
+   "id_venta": 63,
+   "id_producto": 21,
+   "id_cliente": 6,
+   "calificacion": 4,
+   "comentario": "Rico croissant de chocolate, con buena masa y chocolate semiamargo. Me gusta que no sea demasiado dulce. Lo calentaron justo. La presentación es sencilla. El ambiente es tranquilo y ordenado. Los precios son justos. Volvería a pedirlo.",
+   "fecha": "2026-09-28 22:27"
+  },
+  {
+   "id_resena": 69,
+   "id_venta": 110,
+   "id_producto": 22,
+   "id_cliente": 10,
+   "calificacion": 5,
+   "comentario": "El pan de bono es esponjoso, elástico y con mucho sabor a queso. Siempre lo sacan caliente del horno. Es barato y llena. Lo combino con chocolate caliente. Siempre hay buen ambiente en las mañanas. La atención es rápida aunque haya fila. Es lo mejor para un desayuno colombiano.",
+   "fecha": "2026-10-18 17:00"
+  },
+  {
+   "id_resena": 70,
+   "id_venta": 134,
+   "id_producto": 22,
+   "id_cliente": 12,
+   "calificacion": 3,
+   "comentario": "El pan de bono estaba rico, pero un poco seco y frío. Creo que lo habían horneado hace rato. El precio es muy bueno. La atención fue rápida. El local es agradable y limpio. Pagar con tarjeta es fácil. Prefiero venir temprano para encontrarlo recién hecho.",
+   "fecha": "2026-10-29 21:38"
+  },
+  {
+   "id_resena": 71,
+   "id_venta": 105,
+   "id_producto": 22,
+   "id_cliente": 15,
+   "calificacion": 4,
+   "comentario": "Buen pan de bono, con el punto justo de sal. Llegó caliente y suave. Me gustaría que fuera un poco más grande. Con un café con leche es perfecto para la mañana. El lugar es tranquilo y bien ubicado. El personal es amable. Lo recomiendo.",
+   "fecha": "2026-10-15 23:52"
+  },
+  {
+   "id_resena": 72,
+   "id_venta": 30,
+   "id_producto": 23,
+   "id_cliente": 19,
+   "calificacion": 5,
+   "comentario": "La almojábana es suave, húmeda y con mucho sabor a queso fresco. La sirven tibia en una canasta muy bonita. Es más delicada que el pan de bono. Con un tinto es perfecta. El ambiente de la mañana es muy tranquilo. Los meseros son atentos. La recomiendo para el desayuno.",
+   "fecha": "2026-09-14 20:51"
+  },
+  {
+   "id_resena": 73,
+   "id_venta": 52,
+   "id_producto": 23,
+   "id_cliente": 3,
+   "calificacion": 3,
+   "comentario": "La almojábana estaba bien de sabor, pero muy pequeña y un poco dura. Llegó tibia. El precio es bajo, así que no me quejo mucho. La atención fue buena. El local es bonito y ordenado. Pagué en efectivo sin problema. Esperaba que fuera más suave.",
+   "fecha": "2026-09-22 17:55"
+  },
+  {
+   "id_resena": 74,
+   "id_venta": 104,
+   "id_producto": 24,
+   "id_cliente": 24,
+   "calificacion": 4,
+   "comentario": "La galleta de avena es grande, con bordes crujientes y centro suave. Tiene bastantes trozos de chocolate. Es perfecta para la media tarde con un café. El precio es justo. El local es tranquilo para trabajar. La atención es rápida en caja. Me gustaría que tuvieran versión sin azúcar.",
+   "fecha": "2026-10-15 01:09"
+  },
+  {
+   "id_resena": 75,
+   "id_venta": 148,
+   "id_producto": 24,
+   "id_cliente": 8,
+   "calificacion": 5,
+   "comentario": "Me encanta esta galleta, la llevo empacada para la oficina. Es suave por dentro y el chocolate es de buena calidad. No es demasiado dulce. Siempre está fresca. El personal siempre me la empaca con cuidado. Pago con transferencia y es muy ágil. La recomiendo a quien quiera un antojo pequeño.",
+   "fecha": "2026-11-05 20:26"
+  },
+  {
+   "id_resena": 76,
+   "id_venta": 116,
+   "id_producto": 24,
+   "id_cliente": 19,
+   "calificacion": 2,
+   "comentario": "La galleta estaba dura y seca, como si fuera de varios días. Tenía muy pocos chips de chocolate. El empaque estaba abierto. Por el precio no vale la pena. El lugar es bonito, pero ese día la vitrina estaba desordenada. La atención fue indiferente. Prefiero el pan de bono.",
+   "fecha": "2026-10-22 17:33"
+  },
+  {
+   "id_resena": 77,
+   "id_venta": 75,
+   "id_producto": 25,
+   "id_cliente": 10,
+   "calificacion": 5,
+   "comentario": "El sándwich de pollo y pesto es abundante y jugoso. El pan artesanal está bien tostado y el pesto tiene mucho sabor a albahaca. Llegó caliente y con queso derretido. Es un almuerzo completo. El local es cómodo para almorzar y hay buenas mesas. La atención es amable y rápida. Lo recomiendo para quien tiene hambre de verdad.",
+   "fecha": "2026-10-02 17:20"
+  },
+  {
+   "id_resena": 78,
+   "id_venta": 113,
+   "id_producto": 25,
+   "id_cliente": 19,
+   "calificacion": 3,
+   "comentario": "El sándwich estaba rico, pero el pollo estaba un poco seco y le faltaba pesto. El pan sí estaba crujiente. Tardaron casi veinte minutos en prepararlo. El precio es alto para la porción. El lugar estaba lleno al mediodía. La atención fue amable, pero lenta. Lo pediría otra vez si lo preparan con más cuidado.",
+   "fecha": "2026-10-22 02:13"
+  },
+  {
+   "id_resena": 79,
+   "id_venta": 78,
+   "id_producto": 25,
+   "id_cliente": 1,
+   "calificacion": 4,
+   "comentario": "Muy buen sándwich de pollo, con buen pan y sabor fresco. Las papas de paquete no me convencen mucho. Llegó caliente y bien presentado. La porción es buena para el almuerzo. El sitio es tranquilo a la hora del almuerzo. Pagar es rápido. Lo volvería a pedir.",
+   "fecha": "2026-10-03 11:03"
+  },
+  {
+   "id_resena": 80,
+   "id_venta": 181,
+   "id_producto": 26,
+   "id_cliente": 7,
+   "calificacion": 4,
+   "comentario": "El sándwich de queso fundido es sencillo pero delicioso. El queso se estira y el pan está crujiente por fuera. Lo sirven caliente, partido en triángulos. Es reconfortante en un día frío. El local es acogedor y tiene buena música. La atención fue rápida. Le pondría un poco menos de mantequilla.",
+   "fecha": "2026-11-23 20:45"
+  },
+  {
+   "id_resena": 81,
+   "id_venta": 191,
+   "id_producto": 26,
+   "id_cliente": 7,
+   "calificacion": 2,
+   "comentario": "El sándwich de queso llegó frío y el queso ya estaba duro. El pan estaba quemado por un lado. Le comenté al mesero y me ofreció cambiarlo, pero ya tenía prisa. Para el precio esperaba mucho más. El lugar estaba desordenado y con mucho ruido. Pagar en caja tomó varios minutos. No lo recomiendo.",
+   "fecha": "2026-11-23 22:30"
+  },
+  {
+   "id_resena": 82,
+   "id_venta": 3,
+   "id_producto": 27,
+   "id_cliente": 7,
+   "calificacion": 4,
+   "comentario": "La empanada de pollo es horneada, así que no queda grasosa. El relleno está bien sazonado y jugoso. El ají de la casa es delicioso. La sirven caliente. El local es práctico para comer algo rápido. Los precios son muy buenos. Es un buen snack rápido.",
+   "fecha": "2026-09-02 15:39"
+  },
+  {
+   "id_resena": 83,
+   "id_venta": 16,
+   "id_producto": 27,
+   "id_cliente": 16,
+   "calificacion": 3,
+   "comentario": "La empanada tenía buena masa, pero muy poco relleno. Llegó tibia. El ají sí estaba muy rico. El precio es bajo, así que está bien para un antojo. El sitio es agradable y limpio. La atención fue rápida. Esperaba más pollo.",
+   "fecha": "2026-09-07 23:22"
+  },
+  {
+   "id_resena": 84,
+   "id_venta": 177,
+   "id_producto": 27,
+   "id_cliente": 22,
+   "calificacion": 5,
+   "comentario": "Las empanadas de pollo son las mejores de la zona. Masa dorada, relleno abundante y bien caliente. El ají de la casa le da el toque perfecto. Siempre pido dos con un americano. El lugar siempre está limpio y ordenado. Los meseros son muy amables. Las recomiendo para un almuerzo rápido.",
+   "fecha": "2026-11-21 12:10"
+  },
+  {
+   "id_resena": 85,
+   "id_venta": 24,
+   "id_producto": 28,
+   "id_cliente": 15,
+   "calificacion": 5,
+   "comentario": "El quiche de queso es suave y cremoso, con un borde muy crujiente. La porción es generosa. Lo sirven tibio. Es perfecto para un brunch sin gluten en el relleno. El ambiente del brunch es tranquilo y agradable. Los precios son razonables. Lo recomiendo con un latte.",
+   "fecha": "2026-09-13 15:22"
+  },
+  {
+   "id_resena": 86,
+   "id_venta": 47,
+   "id_producto": 28,
+   "id_cliente": 23,
+   "calificacion": 3,
+   "comentario": "El quiche estaba rico, pero un poco frío en el centro. Se notaba recalentado. El queso gratinado sí estaba bueno. La atención fue amable. El local es bonito y la música agradable. Pagué con tarjeta sin problema. Esperaba que estuviera recién hecho.",
+   "fecha": "2026-09-24 00:51"
+  },
+  {
+   "id_resena": 87,
+   "id_venta": 165,
+   "id_producto": 29,
+   "id_cliente": 22,
+   "calificacion": 5,
+   "comentario": "El cheesecake de frutos rojos es cremoso y la salsa tiene el punto justo de acidez. La base de galleta está crujiente. Lo sirven frío y muy bien decorado. Es uno de los postres más bonitos de la vitrina. El lugar es tranquilo para una tarde de postre. Los meseros son atentos. Lo recomiendo a quienes aman los frutos rojos.",
+   "fecha": "2026-11-14 16:32"
+  },
+  {
+   "id_resena": 88,
+   "id_venta": 114,
+   "id_producto": 29,
+   "id_cliente": 4,
+   "calificacion": 4,
+   "comentario": "Muy buen cheesecake, suave y no tan dulce. La salsa de frutos rojos es casera, se nota. La porción es un poco pequeña para el precio. La presentación es preciosa. El ambiente es agradable y la música suave. Se puede pagar con cualquier medio. Volvería por él.",
+   "fecha": "2026-10-21 13:19"
+  },
+  {
+   "id_resena": 89,
+   "id_venta": 135,
+   "id_producto": 29,
+   "id_cliente": 23,
+   "calificacion": 2,
+   "comentario": "El cheesecake estaba aguado y la base de galleta se deshacía. La salsa tenía mucho azúcar y poca fruta. Además llegó a temperatura ambiente, no frío. La presentación se veía bien en la vitrina, pero en el plato no. El servicio fue lento y la mesa estaba sucia. Esperaba más por el precio. Me decepcionó.",
+   "fecha": "2026-10-29 18:06"
+  },
+  {
+   "id_resena": 90,
+   "id_venta": 5,
+   "id_producto": 29,
+   "id_cliente": 5,
+   "calificacion": 5,
+   "comentario": "Pedí el cheesecake para celebrar un cumpleaños y quedamos encantados. Es denso, cremoso y la fruta es fresca. Lo sirvieron con una velita sin cobro adicional. El personal fue muy atento. El lugar es perfecto para celebraciones pequeñas. Nos dieron una mesa grande sin reserva. Totalmente recomendado para celebrar.",
+   "fecha": "2026-09-04 17:33"
+  },
+  {
+   "id_resena": 91,
+   "id_venta": 169,
+   "id_producto": 30,
+   "id_cliente": 15,
+   "calificacion": 5,
+   "comentario": "La torta de chocolate es húmeda e intensa, con una ganache brillante. La porción es generosa. La pedí tibia y quedó perfecta. Con un espresso es una combinación espectacular. El ambiente de la tarde es tranquilo. Los precios de los postres son razonables. Se la recomiendo a los amantes del chocolate.",
+   "fecha": "2026-11-17 13:06"
+  },
+  {
+   "id_resena": 92,
+   "id_venta": 178,
+   "id_producto": 30,
+   "id_cliente": 15,
+   "calificacion": 3,
+   "comentario": "La torta de chocolate tenía buen sabor, pero estaba un poco seca. La ganache era deliciosa. La porción es grande. La atención fue rápida. El local es agradable y limpio. Pagué en efectivo sin problema. Esperaba un bizcocho más húmedo.",
+   "fecha": "2026-11-20 17:30"
+  },
+  {
+   "id_resena": 93,
+   "id_venta": 90,
+   "id_producto": 30,
+   "id_cliente": 23,
+   "calificacion": 4,
+   "comentario": "Rica torta de chocolate, dulce y esponjosa. Me gustaría que tuviera un chocolate un poco más amargo. La presentación es sencilla pero bonita. El precio es razonable. El lugar es acogedor y los meseros son amables. Hay buenas mesas para compartir. La volvería a pedir.",
+   "fecha": "2026-10-11 21:48"
+  },
+  {
+   "id_resena": 94,
+   "id_venta": 103,
+   "id_producto": 30,
+   "id_cliente": 20,
+   "calificacion": 2,
+   "comentario": "La torta de chocolate sabía a nevera, como si llevara varios días guardada. El bizcocho estaba duro y la cobertura agrietada. La presentación fue descuidada, con el plato manchado. No estaba a la altura de las fotos. El lugar estaba lleno y nadie nos atendió durante un buen rato. El precio es alto para lo que recibimos. No la recomiendo.",
+   "fecha": "2026-10-15 23:34"
+  },
+  {
+   "id_resena": 95,
+   "id_venta": 77,
+   "id_producto": 31,
+   "id_cliente": 15,
+   "calificacion": 5,
+   "comentario": "El brownie con helado es el postre perfecto para compartir. El brownie llega tibio y el helado frío, el contraste es delicioso. Tiene nueces y salsa de chocolate encima. La porción es grande. El ambiente es ideal para una cita tranquila. La atención es muy amable. Lo pedimos siempre en pareja.",
+   "fecha": "2026-10-03 17:32"
+  },
+  {
+   "id_resena": 96,
+   "id_venta": 184,
+   "id_producto": 31,
+   "id_cliente": 13,
+   "calificacion": 3,
+   "comentario": "El brownie estaba frío y el helado medio derretido, así que se perdió el contraste. El sabor del chocolate sí era bueno. La presentación quedó un poco desordenada. La atención fue amable. El local es bonito, pero estaba lleno. Pagar tomó un poco de tiempo. Esperaba más cuidado en la temperatura.",
+   "fecha": "2026-11-23 19:43"
+  },
+  {
+   "id_resena": 97,
+   "id_venta": 72,
+   "id_producto": 31,
+   "id_cliente": 14,
+   "calificacion": 4,
+   "comentario": "Muy buen brownie, húmedo y con mucho chocolate. El helado de vainilla es de buena calidad. Me gustaría un poco menos de salsa porque queda muy dulce. El precio es justo. El sitio es tranquilo y bien decorado. Pago siempre con transferencia. Lo recomiendo para un antojo de la tarde.",
+   "fecha": "2026-09-30 19:40"
+  },
+  {
+   "id_resena": 98,
+   "id_venta": 154,
+   "id_producto": 32,
+   "id_cliente": 14,
+   "calificacion": 5,
+   "comentario": "El tiramisú es el mejor postre de la carta para los que amamos el café. El bizcocho está bien empapado y la crema de mascarpone es suave. Lo sirven frío en un recipiente de vidrio muy bonito. No es empalagoso. El lugar es elegante y tranquilo para una tarde. Los meseros recomiendan muy bien los postres. Lo recomiendo con un espresso.",
+   "fecha": "2026-11-08 16:24"
+  },
+  {
+   "id_resena": 99,
+   "id_venta": 179,
+   "id_producto": 32,
+   "id_cliente": 16,
+   "calificacion": 4,
+   "comentario": "Rico tiramisú, con sabor a café bien presente. La crema es ligera. La porción es un poco pequeña para el precio. La presentación es elegante. El ambiente es agradable y la atención rápida. Pagué con tarjeta sin problema. Lo pediría de nuevo.",
+   "fecha": "2026-11-19 15:30"
+  },
+  {
+   "id_resena": 100,
+   "id_venta": 118,
+   "id_producto": 32,
+   "id_cliente": 7,
+   "calificacion": 2,
+   "comentario": "El tiramisú estaba aguado, el bizcocho se deshacía en el café. La crema no tenía sabor a mascarpone. Además llegó a temperatura ambiente. La presentación en el vaso era bonita, pero el sabor no. El local es bonito, pero el servicio fue indiferente. El precio no corresponde a la calidad. No lo volvería a pedir.",
+   "fecha": "2026-10-22 14:29"
+  }
+ ],
+ "pedidos_proveedor": [
+  {
+   "id_pedido": 1,
+   "id_proveedor": 1,
+   "id_empleado": 1,
+   "fecha_pedido": "2026-11-03 09:00",
+   "fecha_recepcion": "2026-11-05 10:30",
+   "estado": "recibido"
+  },
+  {
+   "id_pedido": 2,
+   "id_proveedor": 2,
+   "id_empleado": 4,
+   "fecha_pedido": "2026-11-10 08:15",
+   "fecha_recepcion": "2026-11-11 07:40",
+   "estado": "recibido"
+  },
+  {
+   "id_pedido": 3,
+   "id_proveedor": 3,
+   "id_empleado": 1,
+   "fecha_pedido": "2026-11-18 14:00",
+   "fecha_recepcion": "2026-11-19 09:00",
+   "estado": "recibido"
+  },
+  {
+   "id_pedido": 4,
+   "id_proveedor": 5,
+   "id_empleado": 4,
+   "fecha_pedido": "2026-11-27 11:20",
+   "fecha_recepcion": null,
+   "estado": "pendiente"
+  },
+  {
+   "id_pedido": 5,
+   "id_proveedor": 4,
+   "id_empleado": 1,
+   "fecha_pedido": "2026-11-20 16:45",
+   "fecha_recepcion": null,
+   "estado": "cancelado"
+  }
+ ],
+ "detalle_pedido": [
+  {
+   "id_pedido": 1,
+   "id_ingrediente": 1,
+   "cantidad": 5000,
+   "costo_unitario": 58
+  },
+  {
+   "id_pedido": 2,
+   "id_ingrediente": 2,
+   "cantidad": 40000,
+   "costo_unitario": 4
+  },
+  {
+   "id_pedido": 2,
+   "id_ingrediente": 6,
+   "cantidad": 4000,
+   "costo_unitario": 14
+  },
+  {
+   "id_pedido": 2,
+   "id_ingrediente": 14,
+   "cantidad": 5000,
+   "costo_unitario": 27
+  },
+  {
+   "id_pedido": 2,
+   "id_ingrediente": 13,
+   "cantidad": 3000,
+   "costo_unitario": 29
+  },
+  {
+   "id_pedido": 3,
+   "id_ingrediente": 3,
+   "cantidad": 10000,
+   "costo_unitario": 4
+  },
+  {
+   "id_pedido": 3,
+   "id_ingrediente": 12,
+   "cantidad": 15000,
+   "costo_unitario": 4
+  },
+  {
+   "id_pedido": 3,
+   "id_ingrediente": 20,
+   "cantidad": 8000,
+   "costo_unitario": 8
+  },
+  {
+   "id_pedido": 3,
+   "id_ingrediente": 15,
+   "cantidad": 120,
+   "costo_unitario": 650
+  },
+  {
+   "id_pedido": 4,
+   "id_ingrediente": 10,
+   "cantidad": 500,
+   "costo_unitario": 480
+  },
+  {
+   "id_pedido": 4,
+   "id_ingrediente": 9,
+   "cantidad": 1000,
+   "costo_unitario": 145
+  },
+  {
+   "id_pedido": 5,
+   "id_ingrediente": 11,
+   "cantidad": 3000,
+   "costo_unitario": 29
+  }
+ ],
+ "imagenes": [
+  {
+   "id_img": 1,
+   "id_producto": 1,
+   "archivo": "espresso_1.jpg",
+   "descripcion": "Taza pequeña de espresso con crema color avellana",
+   "foto_a_buscar": "taza pequeña de espresso vista de cerca"
+  },
+  {
+   "id_img": 2,
+   "id_producto": 2,
+   "archivo": "americano_1.jpg",
+   "descripcion": "Taza grande de café negro americano",
+   "foto_a_buscar": "taza grande de café negro"
+  },
+  {
+   "id_img": 3,
+   "id_producto": 3,
+   "archivo": "capuchino_1.jpg",
+   "descripcion": "Capuchino con espuma espesa y cacao espolvoreado",
+   "foto_a_buscar": "capuchino con espuma y cacao encima"
+  },
+  {
+   "id_img": 4,
+   "id_producto": 3,
+   "archivo": "capuchino_2.jpg",
+   "descripcion": "Capuchino con arte latte en forma de hoja",
+   "foto_a_buscar": "capuchino con dibujo de hoja en la espuma"
+  },
+  {
+   "id_img": 5,
+   "id_producto": 4,
+   "archivo": "latte_1.jpg",
+   "descripcion": "Latte en taza alta con arte latte de corazón",
+   "foto_a_buscar": "latte en taza alta con corazón en la espuma"
+  },
+  {
+   "id_img": 6,
+   "id_producto": 4,
+   "archivo": "latte_2.jpg",
+   "descripcion": "Vaso de vidrio con latte y capas de leche",
+   "foto_a_buscar": "latte en vaso de vidrio mostrando las capas"
+  },
+  {
+   "id_img": 7,
+   "id_producto": 5,
+   "archivo": "latte_caramelo_1.jpg",
+   "descripcion": "Latte con hilo de caramelo sobre la espuma",
+   "foto_a_buscar": "latte con caramelo derramado encima"
+  },
+  {
+   "id_img": 8,
+   "id_producto": 5,
+   "archivo": "latte_caramelo_2.jpg",
+   "descripcion": "Bebida de café con caramelo y crema en taza alta",
+   "foto_a_buscar": "café con caramelo y crema batida"
+  },
+  {
+   "id_img": 9,
+   "id_producto": 6,
+   "archivo": "mocaccino_1.jpg",
+   "descripcion": "Mocaccino con crema batida y chocolate",
+   "foto_a_buscar": "mocaccino con crema batida y sirope de chocolate"
+  },
+  {
+   "id_img": 10,
+   "id_producto": 7,
+   "archivo": "flat_white_1.jpg",
+   "descripcion": "Flat white en taza mediana con corazón pequeño",
+   "foto_a_buscar": "flat white en taza mediana"
+  },
+  {
+   "id_img": 11,
+   "id_producto": 8,
+   "archivo": "cafe_olla_1.jpg",
+   "descripcion": "Café de olla en pocillo de barro con canela",
+   "foto_a_buscar": "café en taza de barro con astilla de canela"
+  },
+  {
+   "id_img": 12,
+   "id_producto": 9,
+   "archivo": "cold_brew_1.jpg",
+   "descripcion": "Vaso alto de café frío con hielo",
+   "foto_a_buscar": "cold brew en vaso de vidrio con hielo"
+  },
+  {
+   "id_img": 13,
+   "id_producto": 10,
+   "archivo": "frappe_cafe_1.jpg",
+   "descripcion": "Frappé de café con crema batida y pitillo",
+   "foto_a_buscar": "frappé de café en vaso plástico con crema"
+  },
+  {
+   "id_img": 14,
+   "id_producto": 10,
+   "archivo": "frappe_cafe_2.jpg",
+   "descripcion": "Bebida granizada de café en vaso grande",
+   "foto_a_buscar": "café helado licuado tipo frappuccino"
+  },
+  {
+   "id_img": 15,
+   "id_producto": 11,
+   "archivo": "frappe_caramelo_1.jpg",
+   "descripcion": "Frappé de caramelo con crema y salsa de caramelo",
+   "foto_a_buscar": "frappé con caramelo encima"
+  },
+  {
+   "id_img": 16,
+   "id_producto": 12,
+   "archivo": "latte_helado_1.jpg",
+   "descripcion": "Latte helado en vaso alto con hielo",
+   "foto_a_buscar": "iced latte en vaso de vidrio"
+  },
+  {
+   "id_img": 17,
+   "id_producto": 13,
+   "archivo": "limonada_coco_1.jpg",
+   "descripcion": "Limonada de coco cremosa con rodaja de limón",
+   "foto_a_buscar": "limonada de coco blanca con limón"
+  },
+  {
+   "id_img": 18,
+   "id_producto": 14,
+   "archivo": "malteada_vainilla_1.jpg",
+   "descripcion": "Malteada de vainilla con crema batida en copa",
+   "foto_a_buscar": "malteada de vainilla en copa de vidrio"
+  },
+  {
+   "id_img": 19,
+   "id_producto": 15,
+   "archivo": "chocolate_caliente_1.jpg",
+   "descripcion": "Taza grande de chocolate caliente espumoso",
+   "foto_a_buscar": "chocolate caliente en taza grande"
+  },
+  {
+   "id_img": 20,
+   "id_producto": 15,
+   "archivo": "chocolate_caliente_2.jpg",
+   "descripcion": "Chocolate caliente servido con espuma en taza de cerámica",
+   "foto_a_buscar": "chocolate caliente visto desde arriba"
+  },
+  {
+   "id_img": 21,
+   "id_producto": 16,
+   "archivo": "chocolate_queso_1.jpg",
+   "descripcion": "Chocolate caliente con cubos de queso al lado",
+   "foto_a_buscar": "chocolate caliente con queso"
+  },
+  {
+   "id_img": 22,
+   "id_producto": 17,
+   "archivo": "chai_latte_1.jpg",
+   "descripcion": "Chai latte con canela espolvoreada",
+   "foto_a_buscar": "chai latte con canela encima"
+  },
+  {
+   "id_img": 23,
+   "id_producto": 18,
+   "archivo": "aromatica_frutos_rojos_1.jpg",
+   "descripcion": "Infusión roja de frutos rojos en tetera de vidrio",
+   "foto_a_buscar": "té de frutos rojos en tetera de vidrio"
+  },
+  {
+   "id_img": 24,
+   "id_producto": 19,
+   "archivo": "matcha_latte_1.jpg",
+   "descripcion": "Matcha latte verde en taza alta",
+   "foto_a_buscar": "matcha latte verde"
+  },
+  {
+   "id_img": 25,
+   "id_producto": 20,
+   "archivo": "croissant_mantequilla_1.jpg",
+   "descripcion": "Croissant dorado de mantequilla en plato",
+   "foto_a_buscar": "croissant de mantequilla dorado"
+  },
+  {
+   "id_img": 26,
+   "id_producto": 20,
+   "archivo": "croissant_mantequilla_2.jpg",
+   "descripcion": "Croissant hojaldrado partido por la mitad",
+   "foto_a_buscar": "croissant abierto mostrando las capas"
+  },
+  {
+   "id_img": 27,
+   "id_producto": 21,
+   "archivo": "croissant_chocolate_1.jpg",
+   "descripcion": "Croissant relleno de chocolate derretido",
+   "foto_a_buscar": "croissant de chocolate partido"
+  },
+  {
+   "id_img": 28,
+   "id_producto": 22,
+   "archivo": "pan_bono_1.jpg",
+   "descripcion": "Panes de bono redondos recién horneados",
+   "foto_a_buscar": "pan de bono colombiano"
+  },
+  {
+   "id_img": 29,
+   "id_producto": 23,
+   "archivo": "almojabana_1.jpg",
+   "descripcion": "Almojábanas doradas en canasta",
+   "foto_a_buscar": "almojábana colombiana"
+  },
+  {
+   "id_img": 30,
+   "id_producto": 24,
+   "archivo": "galleta_avena_1.jpg",
+   "descripcion": "Galleta grande de avena con chips de chocolate",
+   "foto_a_buscar": "galleta de avena con chips de chocolate"
+  },
+  {
+   "id_img": 31,
+   "id_producto": 25,
+   "archivo": "sandwich_pollo_1.jpg",
+   "descripcion": "Sándwich tostado de pollo con pesto y queso",
+   "foto_a_buscar": "sándwich de pollo con pesto"
+  },
+  {
+   "id_img": 32,
+   "id_producto": 26,
+   "archivo": "sandwich_queso_1.jpg",
+   "descripcion": "Sándwich de queso fundido partido en triángulos",
+   "foto_a_buscar": "grilled cheese sándwich de queso derretido"
+  },
+  {
+   "id_img": 33,
+   "id_producto": 27,
+   "archivo": "empanada_pollo_1.jpg",
+   "descripcion": "Empanadas horneadas doradas con ají",
+   "foto_a_buscar": "empanadas horneadas"
+  },
+  {
+   "id_img": 34,
+   "id_producto": 28,
+   "archivo": "quiche_queso_1.jpg",
+   "descripcion": "Porción de quiche de queso gratinado",
+   "foto_a_buscar": "porción de quiche"
+  },
+  {
+   "id_img": 35,
+   "id_producto": 29,
+   "archivo": "cheesecake_1.jpg",
+   "descripcion": "Porción de cheesecake con salsa de frutos rojos",
+   "foto_a_buscar": "cheesecake con frutos rojos"
+  },
+  {
+   "id_img": 36,
+   "id_producto": 29,
+   "archivo": "cheesecake_2.jpg",
+   "descripcion": "Cheesecake entero decorado con fresas y moras",
+   "foto_a_buscar": "cheesecake entero con frutos rojos encima"
+  },
+  {
+   "id_img": 37,
+   "id_producto": 30,
+   "archivo": "torta_chocolate_1.jpg",
+   "descripcion": "Porción de torta de chocolate con ganache",
+   "foto_a_buscar": "porción de torta de chocolate"
+  },
+  {
+   "id_img": 38,
+   "id_producto": 30,
+   "archivo": "torta_chocolate_2.jpg",
+   "descripcion": "Torta de chocolate entera con cobertura brillante",
+   "foto_a_buscar": "torta de chocolate entera"
+  },
+  {
+   "id_img": 39,
+   "id_producto": 31,
+   "archivo": "brownie_helado_1.jpg",
+   "descripcion": "Brownie tibio con bola de helado de vainilla",
+   "foto_a_buscar": "brownie con helado de vainilla"
+  },
+  {
+   "id_img": 40,
+   "id_producto": 32,
+   "archivo": "tiramisu_1.jpg",
+   "descripcion": "Tiramisú en recipiente de vidrio con cacao",
+   "foto_a_buscar": "tiramisú en vaso de vidrio"
+  }
+ ]
+}
